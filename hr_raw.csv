@@ -1,0 +1,1061 @@
+employee_id,full_name,gender,age,department,job_title,city,education,hire_date,years_experience,annual_salary,performance_rating,training_hours,absent_days,employment_status
+EMP1113,Nikhil Chopra,Female,57,Finance,Senior Analyst,Bangalore,Bachelor's,2017-12-25,4.0,723600,2,23.0,14.0,Active
+EMP1918,Yash Patel,Female,24,HR,Senior Analyst,Pune,Bachelor's,2018-02-02,2.0,455900,3,25.0,17.0,Active
+EMP1491,Amit Malhotra,Male,46,Sales,Associate,Bangalore,Master's,01 Sep 2015,2.0,648300,3,46.0,4.0,Active
+EMP1927,Ananya Joshi,Male,27,Finance,Manager,Jalandhar,Master's,,6.0,"₹718,000",2,56.0,21.0,active
+EMP1602,Simran Iyer,Female,27,Sales,Analyst,Bangalore,High School,2022-11-19,6.0,N/A,,51.0,3.0,Active
+EMP1146,YASH PATEL,Male,46,Engineering,Senior Analyst,Jalandhar,,2018-06-01,0.0,837000,2,17.0,9.0,Active
+EMP1886,Meera Reddy,Female,25,HR,Lead,Pune,High School,2018-09-12,,"₹501,300",3,16.0,11.0,Resigned
+EMP1317,Ishaan Bansal,Male,37,Operations,Associate,Hyderabad,Bachelor's,2016-04-24,0.0,526300,2,11.0,6.0,Active
+EMP1926,  Neha Kumar  ,female,41,Marketing,Analyst,Mumbai,PhD,2016-07-23,20.0,793500,5,71.0,8.0,Active
+EMP1222,SNEHA BANSAL,Male,51,Sales,Senior Analyst,Bengaluru,Bachelor's,17 Jun 2019,15.0,850200,3,4.0,16.0,Active
+EMP1547,Arjun Verma,female,55,Engineering,Lead,new delhi,Master's,2020-03-12,0.0,"₹960,800",3,76.0,18.0,Active
+EMP1563,  Tanvi Malhotra  ,Male,52,Finance,Associate,Bangalore,Bachelor's,2024-10-19,8.0,"855,000",2,23.0,14.0,Active
+EMP1318,Rohan Mehta,Female,31,SALES,Associate,Mumbai,Bachelor's,19 Sep 2022,9.0,813000,2,34.0,6.0,active
+EMP1757,Rohan Iyer,Female,42,  Marketing,Associate,Jalandhar,Bachelor's,2022-01-08,8.0,766000,5,,10.0,Resigned
+EMP1034,Aditya Jain,Female,25,Engineering,Lead,new delhi,Bachelor's,2019-10-04,4.0,1059300,3,37.0,4.0,Active
+EMP1641,Karan Yadav,Male,57,  Operations,Associate,Chandigarh,Bachelor's,2021-11-10,6.0,625800,4,51.0,0.0,Resigned
+EMP1746,  Aarav Patel  ,Male,39,Engineering,Associate,Delhi,Bachelor's,2019-08-30,9.0,"₹1,172,300",4,67.0,22.0,Active
+EMP1379,Ananya Agarwal,Female,37,Marketing,Lead,Hyderabad,Bachelor's,2023-10-17,16.0,780000,2,29.0,20.0,Active
+EMP1035,Jaspreet Kumar,F,58,OPERATIONS,Senior Analyst,Hyderabad,High School,2016-11-24,24.0,695100,2,53.0,17.0,Active
+EMP1097,Yash Verma,Female,33,sales ,Analyst,Bangalore,Bachelor's,2021-08-12,7.0,757400,3,8.0,13.0,Active
+EMP1854,Rohan Gupta,Female,40,Operations,Senior Analyst,Chennai,Master's,2022-03-11,6.0,595600,3,,,Active
+EMP1009,Tanvi Jain,Female,52,Marketing,Senior Analyst,Chennai,Bachelor's,2023-08-16,1.0,"492,400",3,42.0,19.0,Resigned
+EMP1054,  Rahul Agarwal  ,Female,,ENGINEERING,Senior Analyst,Pune,Bachelor's,08/05/2016,21.0,1418900,2,55.0,22.0,Active
+EMP1023,Neha Joshi,Female,29,Engineering,Analyst,Mumbai,Master's,2020-04-17,8.0,1102300,3,43.0,17.0,Active
+EMP1595,Priya Mehta,Male,33,IT Support,Lead,Chennai,Bachelor's,2023-12-11,12.0,731600,3,70.0,6.0,Active
+EMP1706,Rohan Mishra,F,27,  Operations,Analyst,Chennai,High School,2024-06-21,6.0,610100,3,,18.0,Active
+EMP1658,Gurpreet Chopra,Female,34,ENGINEERING,Manager,,Bachelor's,2020-02-08,2.0,852900,2,46.0,19.0,Active
+EMP1358,Sneha Jain,Female,29,I.T. Support,Senior Analyst,Pune,High School,2018-10-16,8.0,568200,3,41.0,7.0,Active
+EMP1635,KARAN SINGH,Male,39,Sales,Associate,Chandigarh,Bachelor's,2016-12-27,18.0,1059900,4,52.0,21.0,Active
+EMP1357,RIYA MISHRA,Male,55,Sales,Analyst,Pune,Master's,08 Jun 2022,11.0,775000,,72.0,13.0,Terminated
+EMP1125,Ishaan Jain,male,55,Sales,Associate,Bengaluru,Master's,31/12/2015,4.0,589800,5,9.0,13.0,Active
+EMP1493,Vikram Patel,Female,,IT Support,Senior Analyst,Bengaluru,Bachelor's,2016-10-21,28.0,"927,200",3,43.0,3.0,Active
+EMP1668,Simran Mehta,Male,38,Finance,Analyst,Bengaluru,Bachelor's,2021-02-16,17.0,-50000,3,26.0,4.0,Active
+EMP1752,Pooja Gupta,Female,58,Operations,Analyst,Hyderabad,Bachelor's,2020-05-18,10.0,595400,4,2.0,5.0,Active
+EMP1179,Aditya Agarwal,Male,28,I.T. Support,Analyst,Mumbai,Master's,2021-01-18,7.0,661700,3,35.0,2.0,Active
+EMP1843,Priya Nair,Male,33,Engineering,Senior Analyst,Mumbai,Bachelor's,03 Feb 2015,12.0,1290900,2,,21.0,Active
+EMP1350,  Sneha Malhotra  ,Female,28,HR,Associate,Mumbai,Bachelor's,22 Feb 2021,6.0,553500,,,24.0,Active
+EMP1053,Jaspreet Bansal,Female,35,Operations,Senior Analyst,new delhi,Master's,2018-01-07,4.0,520600,2,62.0,9.0,active
+EMP1454,,Female,53,Finance,Lead,Jalandhar,Bachelor's,2024-10-26,4.0,-50000,4,29.0,3.0,Active
+EMP1709,Tanvi Jain,Female,54,Marketing,Senior Analyst,Jalandhar,High School,06/06/2015,8.0,720000,,20.0,13.0,Active
+EMP1153,  Arjun Chopra  ,Female,52,  Operations,Associate,Pune,Bachelor's,2024-09-06,18.0,"745,800",3,72.0,,Active
+EMP1395,Aditya Jain,female,150,I.T. Support,Lead,Jalandhar,Bachelor's,2023-11-17,4.0,"596,500",2,66.0,5.0,Active
+EMP1701,Saanvi Patel,Female,30,Finance,Associate,Mumbai,Bachelor's,21 Oct 2024,9.0,954000,3,43.0,22.0,Terminated
+EMP1558,Isha Chopra,Male,28,Sales,Senior Analyst,Chennai,Master's,03/08/2023,7.0,626100,3,42.0,19.0,Active
+EMP1800,Arjun Agarwal,Female,57,IT-Support,Associate,Pune,Bachelor's,2017-01-11,26.0,815800,3,28.0,10.0,Active
+EMP1242,Neha Gupta,Male,56,SALES,Manager,Chennai,Master's,2017-09-25,15.0,864500,2,,23.0,Active
+EMP1305,Tanvi Jain,Male,31,Engineering,Associate,Hyderabad,Master's,2020-10-27,10.0,1217700,4,42.0,14.0,Active
+EMP1171,Vikram Kaur,Female,57,Engineering,Senior Analyst,Jalandhar,Bachelor's,15/05/2024,24.0,1631100,3,30.0,20.0,active
+EMP1679,Ananya Reddy,Male,49,Sales,Associate,Chandigarh,Bachelor's,2016-12-15,21.0,1062100,3,26.0,18.0,Active
+EMP1805,Jaspreet Singh,female,54,Engineering,Associate,Delhi,Master's,2016-05-13,0.0,833500,3,75.0,14.0,Active
+EMP1196,Karan Chopra,Male,30,HR,Analyst,Bangalore,Bachelor's,2016-10-10,0.0,440500,,41.0,8.0,Active
+EMP1294,Tanvi Yadav,,29,Engineering,Analyst,Delhi,,2023-02-14,8.0,1083100,4,27.0,24.0,Active
+EMP1643,Riya Gupta,Male,40,Operations,Associate,,Master's,2023-05-02,11.0,733100,2,46.0,13.0,Active
+EMP1777,Neha Kumar,Female,54,FINANCE,Associate,Pune,Master's,2023-04-22,29.0,1225200,4,56.0,10.0,Active
+EMP1785,Aditya Reddy,Male,43,Marketing,Lead,Chennai,Bachelor's,2020-02-07,9.0,830200,5,8.0,11.0,Active
+EMP1751,  Kavya Patel  ,Male,52,Marketing,Analyst,Mumbai,High School,17 Sep 2019,6.0,564900,3,9.0,14.0,Active
+EMP1339,Sneha Iyer,Male,54,HR,Analyst,Hyderabad,,16/03/2023,20.0,N/A,5,40.0,9.0,Active
+EMP1244,  Manpreet Malhotra  ,Female,49,SALES,Associate,Chennai,High School,2020-05-16,3.0,"₹664,400",,36.0,23.0,Active
+EMP1046,TANVI REDDY,Male,49,Sales,Analyst,Hyderabad,PhD,2019-06-14,19.0,"900,600",1,74.0,2.0,Active
+EMP1666,  Priya Yadav  ,Male,44,  Operations,Associate,Jalandhar,Bachelor's,2018-04-18,13.0,685800,4,32.0,17.0,Active
+EMP1270,Gurpreet Verma,Male,28,Finance,Lead,Bangalore,Master's,17 Feb 2019,7.0,818800,3,56.0,1.0,active
+EMP1598,Gurpreet Das,,32,I.T. Support,Lead,Bangalore,Master's,17 Aug 2020,11.0,605800,3,7.0,2.0,Active
+EMP1502,Ananya Iyer,Female,33,IT-Support,Associate,Bangalore,Master's,2022-06-21,5.0,562300,9,63.0,3.0,Active
+EMP1705,Vivaan Chopra,Male,41,,Associate,Pune,High School,2015-03-27,20.0,1065500,3,46.0,20.0,Resigned
+EMP1472,ANANYA SINGH,Male,49,Marketing,Analyst,Hyderabad,Bachelor's,2023-12-15,18.0,792600,3,44.0,24.0,Resigned
+EMP1818,Diya Malhotra,Male,45,Sales,Senior Analyst,Chandigarh,Bachelor's,2022-07-23,3.0,643000,3,12.0,17.0,Active
+EMP1610,Simran Chopra,Female,43,Operations,Senior Analyst,Mumbai,Bachelor's,05/05/2018,22.0,870400,5,59.0,20.0,active
+EMP1407,Jaspreet Yadav,Female,46,Engineering,Associate,Chennai,Bachelor's,2022-06-23,5.0,1121300,4,51.0,14.0,Resigned
+EMP1420,Saanvi Bansal,Male,,ENGINEERING,Manager,Chandigarh,Bachelor's,08 May 2020,15.0,1361600,4,0.0,17.0,Active
+EMP1902,  Ananya Sharma  ,Female,41,Engineering,Senior Analyst,Chennai,Bachelor's,2017-05-10,1.0,992700,3,55.0,14.0,Active
+EMP1013,Priya Yadav,Female,49,Sales,Senior Analyst,Hyderabad,Bachelor's,2016-08-29,19.0,1021100,4,77.0,13.0,Terminated
+EMP1838,Diya Nair,M,58,Sales,Senior Analyst,Pune,Master's,2017-05-22,18.0,864700,2,24.0,1.0,Active
+EMP1453,Priya Kumar,Male,35,Operations,Associate,Chennai,PhD,2021-05-30,14.0,681900,4,9.0,17.0,Terminated
+EMP1432,Tanvi Bansal,Male,29,Finance,Lead,Delhi,Master's,2020-01-28,,744800,3,2.0,18.0,Active
+EMP1423,Diya Verma,,36,Engineering,Analyst,Bangalore,,04 Jun 2020,15.0,"₹1,283,400",,62.0,24.0,Active
+EMP1756,Manpreet Patel,Female,46,Operations,Associate,Pune,Master's,2015-03-17,7.0,665600,3,,10.0,Active
+EMP1319,Jaspreet Iyer,Female,23,IT-Support,Analyst,new delhi,Bachelor's,2022-05-12,2.0,513200,5,44.0,8.0,Resigned
+EMP1881,Aarav Malhotra,Male,30,Engineering,Manager,Delhi,Master's,2021-10-29,9.0,1055000,3,13.0,19.0,Active
+EMP1851,Harpreet Kumar,male,23,Sales,Associate,Hyderabad,Master's,01 Sep 2016,0.0,621000,,15.0,13.0,Active
+EMP1630,ROHAN IYER,F,39,Engineering,Associate,Hyderabad,Bachelor's,2020-12-14,0.0,-50000,3,,12.0,Active
+EMP1140,Saanvi Jain,Female,40,Operations,Analyst,Chandigarh,Bachelor's,2015-08-12,10.0,589200,1,,0.0,Active
+EMP1978,Sneha Kaur,Male,42,Marketing,Analyst,Chandigarh,Bachelor's,2024-05-25,8.0,679000,3,38.0,2.0,Active
+EMP1168,YASH PATEL,Female,-1,Engineering,Associate,Hyderabad,Master's,14 Apr 2022,28.0,1931700,2,32.0,19.0,Active
+EMP1099,MEERA DAS,Male,32,Engineering,Associate,Pune,Bachelor's,2019-06-26,11.0,1207400,3,0.0,17.0,Active
+EMP1004,KAVYA VERMA,Female,48,Engineering,Associate,,Bachelor's,2021-01-11,17.0,"₹1,442,100",4,45.0,,Active
+EMP1164,Diya Chopra,Female,26,Operations,Senior Analyst,Bangalore,Bachelor's,10/11/2020,3.0,"509,000",3,45.0,7.0,Active
+EMP1685,Sahil Patel,Male,27,Marketing,Associate,Chennai,Master's,2017-09-01,6.0,702800,,5.0,16.0,Terminated
+EMP1216,Nikhil Singh,Male,22,Engineering,Analyst,Chennai,Bachelor's,2020-06-06,1.0,777100,4,31.0,4.0,Active
+EMP1204,Yash Sharma,Male,33,Engineering,Lead,Hyderabad,Bachelor's,2017-11-08,12.0,1260200,3,2.0,11.0,Active
+EMP1328,Manpreet Malhotra,Male,36,Finance,Analyst,Mumbai,Master's,12 Jun 2015,8.0,922200,4,37.0,22.0,Active
+EMP1788,Amit Mishra,Male,59,I.T. Support,Analyst,Delhi,Bachelor's,2020-03-20,11.0,656700,3,72.0,10.0,Active
+EMP1603,Sneha Agarwal,Female,45,Operations,Associate,Pune,,18/12/2020,14.0,791500,2,64.0,9.0,Active
+EMP1377,Amit Nair,Male,44,Finance,Manager,Delhi,Master's,01 Aug 2022,18.0,"₹1,089,400",3,29.0,15.0,Active
+EMP1414,Tanvi Sharma,Male,44,  Sales,Associate,Pune,Bachelor's,2019-05-29,2.0,632900,4,53.0,16.0,active
+EMP1836,Saanvi Mishra,Female,29,Marketing,Senior Analyst,Bengaluru,Master's,2022-11-05,3.0,551100,4,65.0,4.0,Active
+EMP1372,Jaspreet Reddy,Male,33,Engineering,Manager,Pune,Master's,22 Jun 2022,0.0,866600,3,,24.0,active
+EMP1220,Isha Patel,Female,48,Sales,Associate,Bangalore,Bachelor's,16/12/2020,18.0,923200,3,34.0,13.0,Resigned
+EMP1189,Karan Mehta,Female,53,IT-Support,Associate,Mumbai,Master's,2020-08-13,29.0,979000,3,49.0,1.0,Resigned
+EMP1108,Aditya Verma,Male,56,Sales,Associate,Pune,Bachelor's,2017-04-04,7.0,636600,2,50.0,19.0,Active
+EMP1990,Simran Malhotra,male,50,Operations,Lead,Delhi,Bachelor's,2015-11-26,2.0,518100,5,9.0,15.0,Active
+EMP1430,Isha Iyer,Male,31,Operations,Analyst,Delhi,Master's,2018-12-16,8.0,652100,3,60.0,1.0,Active
+EMP1870,Priya Agarwal,Male,,Finance,Analyst,Delhi,Bachelor's,01 Apr 2017,2.0,"754,800",3,4.0,16.0,Resigned
+EMP1375,Yash Singh,Female,41,Engineering,Analyst,Mumbai,Bachelor's,2016-12-03,7.0,1197000,3,53.0,10.0,Active
+EMP1494,Rohan Mishra,Male,57,Operations,Associate,Bangalore,Bachelor's,2024-03-18,18.0,668900,4,68.0,19.0,Active
+EMP1058,Vivaan Singh,Male,36,Engineering,Associate,Bengaluru,High School,16/09/2023,,"₹1,044,000",4,72.0,21.0,active
+EMP1128,Harpreet Singh,Male,41,Engineering,Senior Analyst,Mumbai,Bachelor's,10 Feb 2024,20.0,1372500,3,6.0,11.0,Active
+EMP1992,Simran Mishra,Male,27,Engineering,Associate,Jalandhar,Bachelor's,2022-07-15,6.0,1213500,4,27.0,0.0,Resigned
+EMP1389,Saanvi Joshi,F,47,,Associate,Bangalore,PhD,2022-05-22,1.0,571000,4,19.0,22.0,Active
+EMP1868,Sneha Verma,Female,30,IT-Support,Senior Analyst,Pune,Master's,2015-12-08,9.0,"646,700",5,20.0,21.0,Active
+EMP1024,Harpreet Mishra,Male,36,Sales,Analyst,Mumbai,Master's,2015-11-11,15.0,"841,300",3,24.0,2.0,Active
+EMP1186,Priya Reddy,Male,51,Operations,Senior Analyst,Hyderabad,Bachelor's,31/08/2020,3.0,573500,5,1.0,21.0,Active
+EMP1618,Aarav Singh,,,Operations,Analyst,Delhi,High School,30/04/2018,1.0,"559,300",3,77.0,2.0,Active
+EMP1680,Aditya Verma,Male,48,Operations,Senior Analyst,Jalandhar,Master's,2017-09-08,15.0,719900,3,73.0,11.0,Active
+EMP1957,Arjun Kaur,,49,HR,Lead,Bengaluru,,2016-07-30,7.0,"₹535,700",4,72.0,7.0,Active
+EMP1049,Simran Singh,Female,48,Sales,Associate,Chandigarh,Bachelor's,11/10/2017,25.0,"1,010,400",3,15.0,6.0,Active
+EMP1947,Diya Joshi,Male,36,Operations,Associate,Delhi,Bachelor's,23 Oct 2024,15.0,729600,3,1.0,0.0,Active
+EMP1507,  Sneha Yadav  ,Female,52,I.T. Support,Manager,Chennai,Master's,2022-06-03,10.0,660700,,67.0,20.0,active
+EMP1094,  Rohan Patel  ,Male,56,IT-Support,Analyst,Bangalore,Bachelor's,2021-12-28,17.0,839700,5,21.0,5.0,Active
+EMP1408,Vivaan Singh,Male,47,Engineering,Analyst,Delhi,Master's,2021-07-22,8.0,1171400,5,2.0,22.0,Active
+EMP1798,SIMRAN AGARWAL,Female,22,Marketing,Analyst,Chandigarh,Bachelor's,2024-06-20,1.0,"₹647,700",5,68.0,22.0,Active
+EMP1791,Sneha Nair,Male,28,  HR,Analyst,Hyderabad,Bachelor's,2022-08-29,7.0,435100,3,52.0,13.0,Resigned
+EMP1708,  Simran Nair  ,Female,40,Engineering,Analyst,Hyderabad,High School,2019-03-16,19.0,1353300,2,3.0,13.0,Active
+EMP1806,Harpreet Bansal,male,25,Engineering,Senior Analyst,Chennai,PhD,2022-09-16,2.0,856500,2,31.0,13.0,Resigned
+EMP1025,MANPREET KUMAR,Male,45,Sales,Associate,Jalandhar,Bachelor's,13/08/2019,0.0,"537,400",5,4.0,16.0,Resigned
+EMP1141,  Harpreet Jain  ,Female,37,Sales,Associate,Hyderabad,High School,2016-06-16,,1031400,4,52.0,,Terminated
+EMP1920,Priya Verma,Male,57,I.T. Support,Associate,Pune,Bachelor's,2023-06-24,27.0,991500,2,56.0,0.0,Active
+EMP1656,Jaspreet Joshi,Male,41,Sales,Associate,Hyderabad,Bachelor's,24 May 2018,7.0,"₹759,000",4,32.0,16.0,Active
+EMP1060,NEHA BANSAL,Female,31,it support ,Analyst,Hyderabad,PhD,12 Mar 2022,10.0,600500,3,55.0,0.0,Active
+EMP1172,Riya Mehta,Female,38,  Sales,Senior Analyst,Bangalore,High School,18/01/2017,,840600,3,2.0,22.0,Terminated
+EMP1098,Meera Singh,Female,28,Engineering,Associate,Delhi,Bachelor's,2016-04-28,7.0,1112800,2,54.0,12.0,Active
+EMP1995,Sneha Nair,Female,34,Sales,Associate,Hyderabad,,2023-01-16,,"903,700",4,38.0,22.0,Active
+EMP1075,Tanvi Mehta,Male,50,FINANCE,Manager,Chandigarh,Bachelor's,2020-12-24,8.0,832900,4,,12.0,Active
+EMP1587,  Aarav Patel  ,Male,48,Engineering,Analyst,Chennai,Bachelor's,16/02/2016,27.0,"₹1,659,100",,32.0,0.0,Resigned
+EMP1508,KARAN JAIN,Male,24,Finance,Senior Analyst,,Master's,2016-12-03,3.0,651600,,73.0,1.0,Active
+EMP1747,Priya Nair,F,59,Engineering,Manager,Mumbai,Bachelor's,11/07/2016,21.0,1537400,2,6.0,10.0,Active
+EMP1522,Gurpreet Kumar,Male,53,Sales,Associate,Pune,Master's,2017-06-07,13.0,808400,3,58.0,1.0,Resigned
+EMP1799,Tanvi Agarwal,Male,24,Operations,Associate,new delhi,High School,2015-08-09,3.0,550700,4,24.0,19.0,Active
+EMP1518,Riya Sharma,Male,47,Finance,Analyst,Jalandhar,Master's,05/03/2015,21.0,1176300,1,36.0,0.0,Active
+EMP1663,Harpreet Verma,Male,58,Engineering,Senior Analyst,Jalandhar,Bachelor's,10/12/2017,28.0,1605200,4,54.0,15.0,active
+EMP1134,Vikram Chopra,Male,48,  Sales,Senior Analyst,Pune,Master's,2023-07-27,23.0,1071600,4,,11.0,active
+EMP1699,Aarav Mehta,Male,50,Operations,Analyst,Chandigarh,Bachelor's,2022-09-28,20.0,800000,4,56.0,1.0,Active
+EMP1285,Yash Nair,Female,39,Engineering,Senior Analyst,Delhi,Master's,23/09/2022,2.0,935100,3,26.0,7.0,Active
+EMP1205,Ishaan Gupta,Female,47,Finance,Analyst,Chennai,Bachelor's,2023-11-05,25.0,"1,110,500",3,41.0,18.0,Active
+EMP1003,,Male,58,Marketing,Senior Analyst,Bangalore,Bachelor's,2019-12-30,3.0,"549,900",,58.0,22.0,Active
+EMP1873,Isha Reddy,Male,40,Engineering,Associate,Chandigarh,Bachelor's,2017-05-13,15.0,1334600,4,17.0,10.0,Terminated
+EMP1742,Priya Joshi,Female,57,Engineering,Manager,Jalandhar,,01 Jul 2020,8.0,1089900,4,79.0,10.0,Active
+EMP1017,,Female,30,HR,Associate,Mumbai,Bachelor's,2022-09-30,9.0,"₹528,400",4,49.0,,Active
+EMP1026,Meera Jain,Female,26,operations ,Associate,Chennai,Master's,2022-03-19,5.0,578400,3,53.0,2.0,Resigned
+EMP1749,Rahul Yadav,F,56,HR,Associate,Chennai,Master's,2016-08-19,8.0,651200,4,43.0,15.0,active
+EMP1650,Manpreet Nair,Female,26,IT-Support,Associate,Bengaluru,Master's,2019-11-22,5.0,"₹562,400",3,48.0,18.0,Active
+EMP1170,Simran Mehta,Male,45,Sales,Lead,Jalandhar,Bachelor's,03 Jun 2019,20.0,1060600,3,77.0,13.0,Active
+EMP1510,Vivaan Verma,Male,58,Sales,Lead,Pune,Bachelor's,2018-03-15,17.0,900500,2,3.0,18.0,active
+EMP1684,Yash Malhotra,Female,59,Engineering,Associate,new delhi,High School,2021-01-14,2.0,"₹928,100",2,,8.0,Active
+EMP1483,Vikram Patel,Male,30,Sales,Analyst,,Bachelor's,2021-04-24,5.0,"550,000",,36.0,23.0,Resigned
+EMP1999,SAANVI MEHTA,Female,41,Engineering,Associate,Bengaluru,Bachelor's,2023-01-26,17.0,"1,313,900",1,76.0,0.0,Active
+EMP1871,Neha Sharma,Female,25,Sales,Associate,Chennai,PhD,2020-06-12,4.0,727600,4,24.0,19.0,Active
+EMP1553,  Rohan Iyer  ,male,49,I.T. Support,Analyst,Hyderabad,Bachelor's,,6.0,549100,,16.0,10.0,Active
+EMP1600,,Female,38,Sales,Associate,Chandigarh,,2023-10-13,17.0,940300,3,77.0,24.0,Active
+EMP1528,Neha Mishra,Male,29,Operations,Manager,Jalandhar,Bachelor's,06 Feb 2023,8.0,535900,4,,23.0,Active
+EMP1713,Harpreet Iyer,Female,30,,Senior Analyst,Jalandhar,Master's,24 Sep 2020,9.0,1150800,4,15.0,16.0,Active
+EMP1702,ISHAAN KUMAR,M,31,Sales,Analyst,Jalandhar,,07 May 2023,10.0,"₹829,600",1,54.0,10.0,active
+EMP1473,ISHA SINGH,Male,55,Finance,Analyst,Hyderabad,Master's,2021-01-14,12.0,1084300,5,,23.0,Active
+EMP1396,Gurpreet Yadav,Female,,Engineering,Associate,Pune,Bachelor's,2021-07-29,18.0,1367400,5,17.0,11.0,Active
+EMP1660,ANANYA MEHTA,Male,43,Operations,Associate,Jalandhar,PhD,2018-11-06,13.0,710800,3,12.0,7.0,Active
+EMP1792,Simran Patel,Female,31,Marketing,Associate,Chennai,Master's,2017-12-09,,813900,,37.0,16.0,Active
+EMP1812,AMIT DAS,M,47,Marketing,Analyst,Chennai,Bachelor's,2020-07-04,19.0,"936,900",,30.0,7.0,Active
+EMP1880,Karan Nair,Male,54,Engineering,Senior Analyst,Hyderabad,Bachelor's,2017-04-01,22.0,1592900,3,77.0,17.0,Active
+EMP1718,Priya Bansal,Female,47,HR,Lead,Pune,Bachelor's,23 Mar 2024,25.0,694700,3,3.0,0.0,Active
+EMP1669,Jaspreet Nair,Female,30,Sales,Analyst,Chandigarh,Bachelor's,2020-06-01,9.0,824300,1,48.0,5.0,active
+EMP1074,  Nikhil Verma  ,Female,44,sales ,Manager,Bengaluru,Master's,26 Feb 2017,,711400,3,26.0,1.0,Terminated
+EMP1856,  Sahil Agarwal  ,Female,35,MARKETING,Manager,Mumbai,Bachelor's,2021-05-06,3.0,644500,4,17.0,14.0,Terminated
+EMP1956,Aarav Mishra,Male,41,ENGINEERING,Lead,Pune,Bachelor's,2023-03-26,14.0,1230700,4,33.0,1.0,Active
+EMP1995,Sneha Nair,Female,34,Sales,Associate,Hyderabad,,2023-01-16,,"903,700",4,38.0,22.0,Active
+EMP1652,Vikram Bansal,female,37,Operations,Analyst,Bangalore,Bachelor's,2019-09-01,16.0,737300,5,73.0,21.0,Active
+EMP1783,  ISHA MALHOTRA  ,Female,50,Sales,Associate,Chandigarh,,2020-10-19,18.0,851000,2,72.0,10.0,Active
+EMP1769,Gurpreet Malhotra,Female,34,IT Support,Senior Analyst,Chandigarh,Bachelor's,2019-11-08,5.0,551500,3,4.0,4.0,Resigned
+EMP1681,Meera Gupta,M,23,Operations,Associate,Mumbai,Bachelor's,19 Sep 2018,2.0,519800,3,70.0,4.0,active
+EMP1489,Meera Chopra,Male,48,Finance,Analyst,Pune,Bachelor's,2021-09-14,,838600,,62.0,,Active
+EMP1860,Aditya Agarwal,Male,42,Sales,Analyst,Jalandhar,Master's,15/02/2016,21.0,986400,3,63.0,4.0,Active
+EMP1667,Amit Das,Female,28,HR,Associate,Hyderabad,Master's,2021-06-10,7.0,589900,2,55.0,14.0,Active
+EMP1513,Aditya Mehta,female,,engineering ,Lead,Delhi,Master's,2016-05-29,6.0,"1,063,700",4,9.0,19.0,Active
+EMP1467,Neha Iyer,,31,Finance,Analyst,Chandigarh,Bachelor's,2023-10-30,6.0,926400,2,19.0,15.0,Active
+EMP1314,Sneha Reddy,Male,37,Sales,Associate,Delhi,Bachelor's,2022-11-01,15.0,837100,3,79.0,15.0,active
+EMP1531,Diya Agarwal,,24,Marketing,Associate,,Master's,2019-01-27,3.0,620600,3,0.0,24.0,Resigned
+EMP1228,Diya Malhotra,male,50,HR,Senior Analyst,Bangalore,Master's,2019-04-25,16.0,752400,,22.0,23.0,Active
+EMP1542,Kavya Yadav,Female,25,Sales,Manager,Hyderabad,Bachelor's,21 Jul 2016,2.0,567500,2,19.0,9.0,Active
+EMP1418,Nikhil Kumar,M,25,HR,Associate,Pune,Master's,2021-02-10,4.0,527900,3,27.0,7.0,Resigned
+EMP1644,Ananya Malhotra,male,58,Engineering,Associate,Delhi,Bachelor's,2019-09-22,22.0,"1,494,100",4,74.0,23.0,Active
+EMP1110,Ananya Jain,Male,42,Finance,Analyst,Bangalore,,2017-10-21,10.0,847200,4,70.0,0.0,Active
+EMP1540,Riya Das,Male,49,Sales,Manager,Bengaluru,Bachelor's,2023-01-14,24.0,1022300,4,35.0,21.0,Active
+EMP1034,Aditya Jain,Female,25,Engineering,Lead,new delhi,Bachelor's,2019-10-04,4.0,1059300,3,37.0,4.0,Active
+EMP1057,SNEHA CHOPRA,Female,27,Sales,Associate,Hyderabad,Master's,2024-05-29,6.0,717300,2,30.0,24.0,Active
+EMP1657,Riya Mehta,Male,57,Finance,Analyst,,Bachelor's,2020-03-06,12.0,890400,5,,20.0,Active
+EMP1449,Aditya Malhotra,Male,40,Finance,Manager,Mumbai,Master's,21/11/2022,15.0,1018400,,68.0,6.0,Active
+EMP1006,Manpreet Mishra,Male,44,Sales,Analyst,Hyderabad,,2019-08-07,16.0,839300,5,29.0,10.0,Active
+EMP1955,Aditya Joshi,F,,Sales,Analyst,Mumbai,Bachelor's,26/05/2018,12.0,864800,3,76.0,11.0,Active
+EMP1651,Harpreet Joshi,Female,24,Sales,Associate,Chennai,,2016-07-24,3.0,"663,500",4,16.0,5.0,active
+EMP1138,Rahul Mishra,Female,39,Operations,Senior Analyst,Jalandhar,Bachelor's,2020-08-09,17.0,741300,4,32.0,6.0,Active
+EMP1163,Rohan Sharma,Female,33,Sales,Senior Analyst,Bangalore,,16 Oct 2018,0.0,572900,4,67.0,15.0,active
+EMP1867,Tanvi Mishra,Male,52,Finance,Associate,Bangalore,Master's,16 Jun 2017,27.0,"₹1,370,400",4,13.0,,Resigned
+EMP1677,Kavya Jain,Female,51,Operations,Analyst,Chennai,High School,2019-09-01,4.0,"₹547,700",5,59.0,10.0,active
+EMP1336,SIMRAN VERMA,,41,Operations,Analyst,Hyderabad,High School,21 Jun 2018,20.0,764600,2,33.0,22.0,active
+EMP1862,Amit Mishra,F,31,Engineering,Senior Analyst,Chandigarh,Bachelor's,2021-04-24,10.0,1151600,5,5.0,5.0,Active
+EMP1043,Aditya Patel,Female,42,IT Support,Analyst,Mumbai,Bachelor's,2017-06-17,21.0,804700,3,28.0,6.0,Terminated
+EMP1577,Arjun Chopra,Male,54,operations ,Associate,Bengaluru,Bachelor's,01/01/2023,10.0,551800,5,43.0,8.0,Active
+EMP1503,Tanvi Kaur,,,operations ,Senior Analyst,Mumbai,Bachelor's,2018-10-08,6.0,599300,3,21.0,3.0,Active
+EMP1063,Aditya Mishra,Female,26,Engineering,Manager,Bangalore,Master's,18/04/2023,5.0,1035600,5,6.0,9.0,Active
+EMP1693,Amit Patel,Male,34,IT Support,Analyst,,Master's,2024-04-11,13.0,631400,3,40.0,15.0,Active
+EMP1890,Vivaan Patel,Male,43,Engineering,Associate,Jalandhar,Bachelor's,2019-08-25,0.0,"977,900",3,10.0,19.0,Active
+EMP1038,ARJUN GUPTA,female,32,Finance,Associate,Bangalore,Bachelor's,2021-02-05,11.0,825600,,49.0,14.0,Active
+EMP1347,Aditya Mehta,F,26,Operations,Analyst,Bangalore,Master's,2020-05-30,5.0,652500,3,32.0,13.0,Active
+EMP1253,Sneha Gupta,Female,36,Finance,Analyst,Chennai,Bachelor's,2022-03-30,7.0,890600,5,75.0,10.0,active
+EMP1351,ISHAAN KUMAR,Female,57,Operations,Associate,Chennai,Master's,2023-11-28,29.0,934800,3,42.0,22.0,Active
+EMP1971,,M,57,marketing ,Associate,Bangalore,High School,2018-08-11,26.0,1008800,4,16.0,20.0,Active
+EMP1452,Neha Agarwal,Male,39,Marketing,Associate,Pune,Bachelor's,2022-08-03,18.0,"₹1,038,500",,72.0,20.0,Active
+EMP1578,Ananya Joshi,Female,55,Engineering,Senior Analyst,Jalandhar,Bachelor's,2024-11-04,11.0,1204800,2,78.0,18.0,Active
+EMP1385,Simran Das,Female,31,Operations,Senior Analyst,Chennai,Master's,2020-04-07,5.0,625600,5,32.0,2.0,Active
+EMP1544,SIMRAN SINGH,Female,23,Finance,Analyst,Mumbai,Bachelor's,19 Apr 2023,,"657,500",5,63.0,8.0,Active
+EMP1834,SNEHA AGARWAL,Male,27,Marketing,Associate,Jalandhar,Bachelor's,2023-09-13,6.0,"₹765,800",3,43.0,23.0,Active
+EMP1435,Neha Gupta,Female,45,IT-Support,Analyst,Delhi,Bachelor's,28 Oct 2024,20.0,771200,4,66.0,14.0,active
+EMP1739,  KAVYA NAIR  ,Male,53,Finance,Analyst,Bengaluru,Bachelor's,2016-12-03,21.0,"₹1,091,200",4,,2.0,Terminated
+EMP1796,Karan Sharma,Female,48,Finance,Senior Analyst,Bangalore,PhD,2019-05-31,0.0,613100,4,61.0,21.0,active
+EMP1137,Priya Jain,Male,40,Operations,Associate,Jalandhar,Master's,,8.0,603800,4,72.0,3.0,Active
+EMP1259,Rahul Chopra,Female,37,Sales,Associate,Jalandhar,Master's,2017-12-29,3.0,620900,3,67.0,11.0,Active
+EMP1297,Arjun Yadav,Male,56,HR,Analyst,Hyderabad,Bachelor's,2019-04-14,27.0,744100,2,25.0,20.0,Active
+EMP1316,Neha Reddy,,46,Engineering,Senior Analyst,Pune,Bachelor's,25/07/2016,8.0,1112200,4,13.0,18.0,Resigned
+EMP1185,Meera Bansal,Male,58,Engineering,Associate,Chandigarh,Bachelor's,05/10/2020,18.0,1203000,3,65.0,6.0,Active
+EMP1817,Priya Kaur,Female,52,finance ,Associate,Jalandhar,Master's,2017-11-18,19.0,1008800,5,40.0,22.0,Active
+EMP1262,Arjun Patel,Male,50,Sales,Associate,Chandigarh,Master's,2022-02-23,9.0,824600,5,45.0,23.0,Active
+EMP1773,Harpreet Yadav,Female,26,HR,Manager,Bangalore,Master's,27/07/2017,5.0,"465,900",3,23.0,24.0,Active
+EMP1786,Manpreet Yadav,Male,28,Marketing,Lead,Mumbai,Master's,2020-04-12,,"670,400",4,55.0,1.0,Resigned
+EMP1887,Jaspreet Singh,Male,28,I.T. Support,Manager,Jalandhar,Bachelor's,2023-01-17,7.0,578000,2,41.0,10.0,Resigned
+EMP1779,Isha Joshi,Male,38,Engineering,Lead,Chennai,Master's,02 Nov 2015,6.0,1097700,4,52.0,14.0,Resigned
+EMP1882,Pooja Iyer,Female,43,  Finance,Senior Analyst,Bangalore,Master's,2021-03-08,20.0,"₹1,077,800",5,58.0,,Active
+EMP1704,Aarav Mehta,Male,57,  Marketing,Associate,Pune,Bachelor's,2015-12-27,3.0,634200,4,14.0,18.0,Active
+EMP1061,  Simran Jain  ,F,33,Engineering,Analyst,Chennai,Bachelor's,2018-05-20,11.0,1182200,3,8.0,14.0,active
+EMP1937,Priya Singh,Female,39,Engineering,Senior Analyst,Jalandhar,Bachelor's,13 Feb 2021,18.0,"1,386,800",3,6.0,13.0,Active
+EMP1597,Sneha Malhotra,Female,43,Sales,Manager,,Master's,02 Jul 2021,8.0,758000,3,30.0,0.0,Active
+EMP1324,YASH YADAV,Female,38,Engineering,Senior Analyst,Chennai,Bachelor's,2017-11-13,17.0,1529700,3,72.0,4.0,Resigned
+EMP1859,Priya Kaur,Male,38,Sales,Associate,Delhi,Master's,2015-06-15,4.0,"₹648,200",4,55.0,14.0,Active
+EMP1842,Meera Kaur,Female,43,Sales,Senior Analyst,Pune,Master's,2021-12-02,18.0,880300,4,53.0,0.0,active
+EMP1525,SNEHA REDDY,Male,30,Engineering,Analyst,Bangalore,Master's,04 May 2022,1.0,805000,,20.0,20.0,Active
+EMP1562,TANVI YADAV,Female,37,Marketing,Manager,new delhi,Bachelor's,2023-07-01,16.0,899700,3,16.0,1.0,active
+EMP1613,Ananya Das,Female,24,Operations,Manager,Chennai,Master's,13/12/2021,3.0,543200,3,,17.0,active
+EMP1445,Aditya Agarwal,Female,49,Finance,Analyst,Bangalore,Master's,2015-09-04,16.0,1229600,4,4.0,8.0,Active
+EMP1601,Isha Mishra,Male,45,Marketing,Associate,Hyderabad,Bachelor's,2019-01-30,6.0,567900,3,15.0,17.0,Active
+EMP1148,Tanvi Nair,Female,59,Operations,Manager,Delhi,Bachelor's,2023-05-15,3.0,526900,5,1.0,19.0,Active
+EMP1564,Amit Malhotra,Male,51,Finance,Lead,Mumbai,Master's,2016-10-21,22.0,"₹1,066,900",3,33.0,10.0,Active
+EMP1713,Harpreet Iyer,Female,30,,Senior Analyst,Jalandhar,Master's,24 Sep 2020,9.0,1150800,4,15.0,16.0,Active
+EMP1403,Amit Singh,Female,59,Operations,Manager,Chandigarh,Master's,16 Dec 2015,14.0,N/A,,42.0,24.0,Active
+EMP1586,Karan Kumar,Male,39,Sales,Analyst,Chandigarh,Master's,2016-09-05,18.0,865800,,64.0,18.0,Active
+EMP1750,Sneha Mehta,Male,44,Engineering,Associate,Mumbai,Bachelor's,05 Feb 2016,19.0,"₹1,328,500",3,76.0,13.0,Active
+EMP1109,Neha Iyer,Male,30,Engineering,Lead,Chandigarh,PhD,2021-07-11,0.0,"₹969,000",1,54.0,23.0,Active
+EMP1487,Diya Gupta,male,58,Operations,Senior Analyst,Chennai,Bachelor's,2023-11-03,,925000,2,72.0,9.0,Terminated
+EMP1653,Rohan Gupta,Male,150,Marketing,Associate,Delhi,Bachelor's,08 Oct 2021,20.0,935400,3,63.0,17.0,Terminated
+EMP1589,Rohan Sharma,Male,56,  Sales,Associate,Chandigarh,Bachelor's,2022-08-10,3.0,628500,3,50.0,17.0,Active
+EMP1627,Simran Verma,Male,31,Sales,Senior Analyst,Chandigarh,Bachelor's,2022-01-23,4.0,634500,3,20.0,7.0,Active
+EMP1090,YASH KUMAR,Female,35,Sales,Manager,new delhi,Bachelor's,2020-09-11,13.0,"892,500",3,72.0,19.0,Active
+EMP1802,Ananya Joshi,Female,52,HR,Analyst,Chandigarh,Master's,28 Apr 2020,9.0,"₹634,600",4,56.0,15.0,Active
+EMP1232,Aarav Das,Female,47,Engineering,Analyst,Chandigarh,Bachelor's,2016-06-25,14.0,1342900,4,27.0,5.0,Active
+EMP1411,Diya Bansal,Male,59,I.T. Support,Associate,Chandigarh,Bachelor's,01 Feb 2019,20.0,"₹792,500",4,-10.0,9.0,Active
+EMP1284,Simran Chopra,Female,37,Engineering,Associate,Chandigarh,PhD,2021-03-19,16.0,1399700,4,4.0,8.0,Active
+EMP1158,Gurpreet Agarwal,Female,47,Sales,Manager,Jalandhar,Bachelor's,2022-02-14,3.0,594200,4,65.0,15.0,Active
+EMP1256,Tanvi Yadav,female,28,IT Support,Associate,Chennai,Bachelor's,2015-10-20,7.0,545200,4,76.0,5.0,Active
+EMP1585,Vikram Malhotra,Female,30,sales ,Manager,new delhi,Bachelor's,2016-04-21,9.0,688600,4,14.0,11.0,Active
+EMP1096,Vikram Reddy,Female,28,HR,Associate,Bangalore,Bachelor's,2022-07-24,7.0,N/A,3,22.0,7.0,Active
+EMP1914,Vikram Das,Male,51,SALES,Analyst,Pune,Master's,2015-11-02,2.0,633200,4,34.0,7.0,Resigned
+EMP1326,Kavya Yadav,Male,28,Engineering,Analyst,Bengaluru,Bachelor's,2016-03-28,5.0,925100,1,55.0,7.0,Active
+EMP1399,Arjun Nair,Female,49,  Finance,Senior Analyst,Delhi,Master's,2015-07-13,28.0,N/A,5,46.0,5.0,Active
+EMP1541,Yash Chopra,female,44,Sales,Analyst,Jalandhar,Bachelor's,2022-11-24,13.0,1038500,2,4.0,12.0,Active
+EMP1626,  Aditya Mishra  ,Female,51,Finance,Manager,Chandigarh,Bachelor's,03/01/2020,26.0,1207400,3,48.0,,Active
+EMP1249,Riya Nair,Male,37,Sales,Analyst,new delhi,Bachelor's,2015-02-07,1.0,"518,200",,33.0,23.0,Active
+EMP1985,Nikhil Iyer,Female,34,Engineering,Associate,Bengaluru,Master's,2024-06-30,13.0,1314300,4,7.0,10.0,Active
+EMP1015,  Neha Gupta  ,Male,39,Finance,Senior Analyst,Mumbai,Bachelor's,2018-12-11,18.0,"₹1,127,600",,67.0,20.0,Active
+EMP1159,YASH MISHRA,Male,55,HR,Analyst,Bengaluru,Bachelor's,2022-05-31,25.0,"707,000",3,29.0,24.0,Active
+EMP1933,Ananya Mishra,male,49,Operations,Associate,Mumbai,Bachelor's,2022-08-14,7.0,"₹516,100",2,40.0,9.0,Active
+EMP1048,Rohan Bansal,Female,28,Engineering,Manager,Pune,Master's,2015-07-08,3.0,"₹993,100",4,23.0,10.0,Active
+EMP1325,Rahul Bansal,Female,51,IT-Support,Manager,Chandigarh,Bachelor's,2020-03-17,10.0,615500,3,52.0,5.0,active
+EMP1367,Kavya Bansal,Male,32,SALES,Senior Analyst,Hyderabad,Bachelor's,2020-10-03,11.0,"901,400",,68.0,0.0,Active
+EMP1426,Yash Gupta,Male,40,HR,Associate,Bangalore,Bachelor's,2024-07-01,18.0,599700,3,21.0,20.0,Active
+EMP1344,NEHA MISHRA,Female,42,Marketing,Analyst,Bangalore,Bachelor's,2021-09-30,16.0,892300,,63.0,5.0,Active
+EMP1308,Rohan Mehta,Male,22,Finance,Analyst,Pune,Bachelor's,2018-08-18,1.0,748400,3,38.0,5.0,active
+EMP1360,Diya Iyer,Female,59,Operations,Analyst,Mumbai,Bachelor's,2023-04-10,0.0,"₹531,200",3,30.0,21.0,Active
+EMP1127,Simran Singh,Female,56,  Engineering,Associate,Bengaluru,Bachelor's,2016-09-20,12.0,1264500,3,35.0,18.0,active
+EMP1471,Riya Jain,male,50,Operations,Analyst,Mumbai,High School,21 May 2024,2.0,602100,3,31.0,2.0,Active
+EMP1462,Rohan Iyer,Male,54,Engineering,Associate,Pune,Bachelor's,07 Nov 2020,28.0,1439400,3,68.0,13.0,Active
+EMP1237,Simran Mishra,M,59,Engineering,Associate,Bangalore,High School,2020-12-20,25.0,1528400,3,58.0,9.0,Active
+EMP1167,  Neha Yadav  ,Female,32,Sales,Associate,Bangalore,Bachelor's,2022-01-25,2.0,621400,3,63.0,14.0,Active
+EMP1455,  Jaspreet Kumar  ,Male,54,Finance,Senior Analyst,Mumbai,Bachelor's,07/03/2018,9.0,957900,3,21.0,4.0,Active
+EMP1463,Amit Patel,Female,23,Finance,Associate,new delhi,Bachelor's,2023-09-27,2.0,694300,3,35.0,5.0,Active
+EMP1080,Isha Bansal,Female,38,Sales,Associate,Jalandhar,Master's,28/11/2015,12.0,681000,,36.0,14.0,Active
+EMP1514,Amit Patel,M,,Engineering,Manager,Chennai,Bachelor's,2022-05-20,10.0,1224500,,42.0,15.0,Terminated
+EMP1556,Ishaan Mehta,Female,48,HR,Analyst,Jalandhar,Bachelor's,2018-07-29,5.0,507800,4,53.0,19.0,Active
+EMP1966,Tanvi Das,Male,51,Engineering,Analyst,new delhi,Master's,2021-01-12,23.0,1432800,3,31.0,19.0,Active
+EMP1030,Riya Agarwal,Female,49,HR,Senior Analyst,Bangalore,Master's,2017-01-05,21.0,776600,3,62.0,14.0,Active
+EMP1242,Neha Gupta,Male,56,SALES,Manager,Chennai,Master's,2017-09-25,15.0,864500,2,,23.0,Active
+EMP1691,,Female,45,sales ,Senior Analyst,Jalandhar,Master's,07/10/2023,19.0,884900,3,22.0,12.0,Active
+EMP1761,Ishaan Kumar,male,41,I.T. Support,Analyst,Chennai,Bachelor's,2018-01-26,20.0,667700,4,21.0,12.0,Active
+EMP1551,Riya Kumar,,41,SALES,Analyst,Delhi,,2015-05-16,20.0,852400,3,34.0,9.0,Active
+EMP1362,  Jaspreet Singh  ,F,23,Sales,Analyst,Chandigarh,,2020-03-01,2.0,570500,2,52.0,24.0,Resigned
+EMP1594,Amit Sharma,Male,31,Engineering,Associate,Mumbai,PhD,2020-12-21,10.0,1086000,,71.0,1.0,Active
+EMP1938,KAVYA JOSHI,Female,49,Engineering,Analyst,Jalandhar,,2020-12-22,23.0,1406300,3,31.0,18.0,Active
+EMP1027,Rahul Sharma,Female,50,Sales,Manager,Delhi,Master's,2018-03-23,18.0,864700,1,55.0,9.0,Active
+EMP1306,JASPREET REDDY,Male,32,Finance,Associate,Hyderabad,Bachelor's,2016-11-11,11.0,881600,,78.0,12.0,Active
+EMP1122,  Vikram Verma  ,Female,39,Engineering,Analyst,Pune,Master's,2017-07-22,18.0,1360600,1,5.0,3.0,Active
+EMP1899,RAHUL KAUR,Male,57,Sales,Associate,Delhi,High School,2021-06-05,22.0,1022500,4,,19.0,Active
+EMP1964,Ishaan Das,Female,29,Engineering,Analyst,Chandigarh,High School,2017-06-25,8.0,993600,5,36.0,14.0,Terminated
+EMP1509,  Vivaan Singh  ,Male,35,marketing ,Associate,Chandigarh,Bachelor's,,14.0,669400,3,33.0,17.0,Active
+EMP1744,Ananya Kaur,Male,31,Sales,Associate,Hyderabad,Bachelor's,07 Sep 2020,9.0,718500,3,79.0,6.0,Active
+EMP1994,Kavya Iyer,Female,41,Finance,Associate,Delhi,Master's,2024-03-24,7.0,649100,5,39.0,3.0,Active
+EMP1983,Karan Jain,Female,47,Finance,Associate,Bengaluru,Bachelor's,12/10/2021,19.0,"1,137,800",4,75.0,23.0,Active
+EMP1577,Arjun Chopra,Male,54,operations ,Associate,Bengaluru,Bachelor's,01/01/2023,10.0,551800,5,43.0,8.0,Active
+EMP1271,Ishaan Kumar,Male,37,Finance,Analyst,Delhi,Bachelor's,2021-08-04,7.0,886900,3,0.0,10.0,active
+EMP1361,  Tanvi Singh  ,Female,50,HR,Analyst,Pune,Master's,2023-07-21,1.0,"421,600",9,79.0,6.0,Active
+EMP1935,Vivaan Gupta,male,54,Sales,Associate,Pune,High School,2017-10-28,22.0,"1,008,900",3,67.0,12.0,Active
+EMP1277,Isha Kaur,Male,31,ENGINEERING,Analyst,Pune,High School,2015-06-23,5.0,1019900,3,45.0,19.0,Active
+EMP1872,Kavya Das,Female,54,HR,Associate,Chandigarh,High School,2015-03-16,3.0,540400,3,11.0,7.0,Active
+EMP1936,Vikram Iyer,Female,41,Engineering,Analyst,Jalandhar,Master's,2018-06-08,18.0,"₹1,604,800",2,65.0,17.0,Active
+EMP1829,Tanvi Mehta,Male,27,Marketing,Senior Analyst,Bengaluru,,2017-08-08,6.0,611400,3,72.0,2.0,Active
+EMP1970,Diya Mehta,Female,40,Sales,Lead,Chennai,Master's,2021-09-09,19.0,985300,2,60.0,17.0,Active
+EMP1969,Yash Gupta,Female,45,Engineering,Associate,Chandigarh,High School,29/07/2021,24.0,1673100,3,61.0,19.0,Active
+EMP1147,AMIT KAUR,Female,53,IT Support,Senior Analyst,Mumbai,,2023-07-03,5.0,509100,1,28.0,11.0,Active
+EMP1299,Vikram Malhotra,F,52,Marketing,Associate,Hyderabad,Master's,2016-10-19,21.0,788600,2,56.0,2.0,Active
+EMP1734,Jaspreet Verma,Male,34,Engineering,Associate,Chandigarh,Master's,2019-08-15,7.0,987400,4,72.0,7.0,Active
+EMP1915,Meera Das,Male,24,ENGINEERING,Analyst,Chennai,Bachelor's,2015-09-29,,910700,4,20.0,22.0,Active
+EMP1934,Aarav Mishra,Female,28,Marketing,Analyst,,Master's,09/05/2016,7.0,690000,1,46.0,1.0,Active
+EMP1874,Nikhil Agarwal,Male,45,Engineering,Lead,Hyderabad,Master's,2020-08-05,24.0,1533800,,61.0,9.0,Active
+EMP1051,Nikhil Sharma,Male,28,HR,Associate,Jalandhar,Master's,2024-01-08,7.0,460200,3,18.0,12.0,Active
+EMP1905,Rohan Bansal,Female,50,Marketing,Senior Analyst,Pune,Master's,,14.0,780400,1,70.0,3.0,Active
+EMP1623,Tanvi Jain,F,38,IT-Support,Manager,Chandigarh,Bachelor's,2015-09-26,17.0,"₹796,300",4,,7.0,Active
+EMP1022,Aditya Das,Female,36,HR,Analyst,Jalandhar,Master's,2021-07-25,15.0,645700,1,56.0,13.0,Terminated
+EMP1500,NIKHIL AGARWAL,Female,24,  HR,Analyst,Bangalore,Bachelor's,2017-04-11,3.0,564500,4,35.0,,Resigned
+EMP1694,Sahil Iyer,Female,37,Operations,Senior Analyst,Hyderabad,Master's,19 Aug 2023,12.0,"678,900",4,73.0,18.0,Active
+EMP1664,Harpreet Patel,male,41,Sales,Associate,Bangalore,Master's,10/02/2023,8.0,813600,5,28.0,23.0,Active
+EMP1209,Saanvi Kaur,Male,30,  Engineering,Associate,Jalandhar,,2020-05-27,9.0,"₹1,153,000",2,71.0,,Active
+EMP1409,Simran Das,Male,40,IT-Support,Associate,Pune,Bachelor's,2020-04-14,4.0,"641,300",3,34.0,7.0,Active
+EMP1142,  NEHA IYER  ,Female,39,Operations,Lead,Hyderabad,Bachelor's,2023-01-06,2.0,497800,3,10.0,4.0,Active
+EMP1050,  Nikhil Kumar  ,Male,-1,I.T. Support,Manager,Bangalore,High School,2023-05-28,3.0,559600,4,9.0,19.0,Active
+EMP1166,Arjun Yadav,Male,50,Operations,Associate,Delhi,Master's,23 May 2024,19.0,813900,,72.0,,Active
+EMP1686,  Neha Nair  ,Male,26,Engineering,Analyst,Delhi,High School,04 May 2021,5.0,1139300,3,36.0,23.0,Active
+EMP1582,Sneha Singh,male,29,hr ,Analyst,Bangalore,Bachelor's,2016-02-23,8.0,469700,4,1.0,23.0,Active
+EMP1081,PRIYA NAIR,Male,53,ENGINEERING,Associate,Hyderabad,Master's,2024-06-24,13.0,1090900,,75.0,4.0,Active
+EMP1572,Arjun Jain,Female,48,Operations,Analyst,Jalandhar,Bachelor's,2023-01-01,23.0,733200,3,,3.0,Active
+EMP1321,Tanvi Jain,Male,28,HR,Analyst,Chennai,Bachelor's,2019-02-15,7.0,576400,5,33.0,,Active
+EMP1984,Tanvi Kumar,female,,HR,Analyst,Mumbai,Master's,2021-09-24,9.0,543700,3,21.0,22.0,Active
+EMP1993,Nikhil Gupta,Female,32,Finance,Analyst,Hyderabad,Bachelor's,21/09/2020,11.0,876000,2,10.0,3.0,Active
+EMP1442,Nikhil Agarwal,Male,39,  Engineering,Associate,Bengaluru,Bachelor's,2018-04-03,18.0,"₹1,368,400",3,45.0,23.0,Active
+EMP1066,Aditya Chopra,Female,53,  Sales,Analyst,Mumbai,Master's,04 Apr 2023,8.0,838600,3,55.0,20.0,Resigned
+EMP1334,Riya Singh,Female,24,  Sales,Analyst,Jalandhar,Bachelor's,25 Nov 2020,3.0,"581,500",3,37.0,13.0,Active
+EMP1953,SAANVI KUMAR,Male,39,I.T. Support,Senior Analyst,Chennai,Bachelor's,2022-06-13,18.0,810600,,67.0,19.0,Active
+EMP1725,Saanvi Sharma,Female,59,Marketing,Senior Analyst,Pune,Bachelor's,2021-05-14,15.0,846600,2,10.0,12.0,Resigned
+EMP1289,Sahil Singh,Male,29,Engineering,Analyst,Bengaluru,Master's,2021-02-19,8.0,1073500,4,55.0,15.0,Resigned
+EMP1857,SIMRAN JOSHI,Female,22,Sales,Analyst,Mumbai,Bachelor's,25/08/2023,1.0,659100,2,,24.0,Active
+EMP1649,Sneha Sharma,Male,50,Operations,Manager,Bengaluru,Bachelor's,11 Aug 2018,17.0,783100,4,79.0,21.0,Active
+EMP1283,Kavya Gupta,Female,25,Marketing,Associate,Chennai,Bachelor's,2022-11-09,4.0,556300,2,73.0,6.0,Active
+EMP1821,Neha Chopra,Female,22,Marketing,Senior Analyst,Bangalore,Master's,2024-06-22,0.0,"₹466,200",9,78.0,17.0,Active
+EMP1568,Gurpreet Reddy,Male,50,Marketing,Manager,Delhi,Bachelor's,2020-02-11,29.0,982100,3,20.0,14.0,Active
+EMP1064,Pooja Malhotra,Female,48,Sales,Analyst,Chandigarh,,2023-01-10,7.0,709800,3,17.0,3.0,Active
+EMP1714,SAANVI MISHRA,Female,49,Operations,Manager,Chennai,Bachelor's,2021-07-08,12.0,"₹741,200",4,23.0,20.0,Active
+EMP1264,Riya Iyer,Male,42,  Finance,Analyst,Delhi,Bachelor's,2024-08-04,9.0,830800,3,75.0,0.0,Active
+EMP1466,Rohan Malhotra,Male,42,Operations,Senior Analyst,Hyderabad,Bachelor's,21/07/2022,21.0,798000,3,49.0,7.0,Active
+EMP1596,  Ishaan Agarwal  ,Female,34,  Engineering,Manager,Jalandhar,Master's,2020-02-11,13.0,1456900,3,3.0,23.0,Active
+EMP1632,  Rohan Sharma  ,Female,23,Operations,Analyst,Hyderabad,Bachelor's,2017-06-14,1.0,447200,2,0.0,8.0,Active
+EMP1020,Diya Mishra,M,35,Marketing,Analyst,Bangalore,High School,2019-06-24,11.0,"694,700",5,10.0,7.0,Active
+EMP1459,Rohan Malhotra,Male,37,Finance,Senior Analyst,Bangalore,Master's,2017-12-11,13.0,989700,5,12.0,16.0,Active
+EMP1845,Jaspreet Joshi,Male,40,finance ,Analyst,Chennai,High School,12 May 2022,19.0,"1,220,400",3,65.0,16.0,Active
+EMP1767,Nikhil Sharma,Female,50,Marketing,Analyst,Hyderabad,Master's,2024-06-17,22.0,899100,,56.0,7.0,Resigned
+EMP1296,Rohan Das,Male,30,MARKETING,Senior Analyst,Chandigarh,Bachelor's,07/10/2024,9.0,640100,4,,3.0,active
+EMP1723,YASH DAS,Male,59,Sales,Analyst,Chennai,Bachelor's,2015-04-21,19.0,823200,,3.0,22.0,Active
+EMP1781,Rohan Iyer,Female,30,Engineering,Manager,Mumbai,,2024-07-11,4.0,"₹1,063,600",2,42.0,16.0,Terminated
+EMP1261,Ishaan Yadav,F,40,I.T. Support,Senior Analyst,Pune,Bachelor's,25/02/2019,8.0,"₹642,100",3,40.0,16.0,Active
+EMP1960,Karan Kaur,Female,57,Operations,Analyst,new delhi,Master's,2023-12-08,20.0,874700,3,54.0,2.0,Resigned
+EMP1078,Ananya Chopra,Male,29,Engineering,Senior Analyst,Delhi,Bachelor's,2022-04-29,8.0,1380200,5,16.0,5.0,Active
+EMP1700,Tanvi Gupta,Female,27,Marketing,Manager,Chennai,Bachelor's,2021-09-15,6.0,698600,3,20.0,17.0,Active
+EMP1397,PRIYA MEHTA,Male,58,Engineering,Associate,Mumbai,Bachelor's,2023-06-02,13.0,N/A,1,8.0,11.0,Active
+EMP1901,Neha Mehta,Female,58,IT-Support,Manager,Bengaluru,Bachelor's,03 Jun 2018,8.0,572000,3,52.0,23.0,Active
+EMP1504,Manpreet Kaur,,150,Engineering,Senior Analyst,Mumbai,High School,2017-11-18,1.0,1001400,5,,20.0,Active
+EMP1778,Sahil Mishra,M,59,Engineering,Senior Analyst,Mumbai,Bachelor's,20/06/2024,11.0,985300,4,37.0,14.0,Active
+EMP1909,Diya Mehta,M,56,Finance,Manager,Chennai,Master's,29/03/2019,20.0,1160300,3,67.0,4.0,Active
+EMP1188,,Male,24,engineering ,Associate,Mumbai,Master's,30/12/2023,,994200,3,17.0,11.0,Active
+EMP1251,Yash Joshi,Female,50,Operations,Analyst,Mumbai,Bachelor's,2020-12-27,9.0,716800,3,4.0,8.0,Active
+EMP1071,Saanvi Nair,Female,40,Sales,Lead,Hyderabad,Master's,2022-05-31,19.0,909100,3,76.0,21.0,Resigned
+EMP1101,RAHUL BANSAL,Female,26,Engineering,Associate,Jalandhar,Master's,2017-11-02,5.0,1094500,2,70.0,9.0,Active
+EMP1523,Rohan Malhotra,Male,28,Finance,Analyst,Jalandhar,Master's,24 Dec 2023,4.0,840100,3,75.0,2.0,Active
+EMP1419,AARAV IYER,Male,32,IT-Support,Manager,new delhi,Bachelor's,2021-01-26,11.0,636700,3,53.0,24.0,Active
+EMP1412,Vikram Verma,Female,30,Sales,Analyst,Mumbai,Bachelor's,2022-12-17,9.0,"₹735,300",4,15.0,17.0,Active
+EMP1889,Arjun Bansal,Male,53,ENGINEERING,Associate,Delhi,Master's,2015-05-15,6.0,996300,,47.0,,Active
+EMP1981,DIYA YADAV,Male,25,Engineering,Analyst,Bengaluru,High School,2016-01-25,4.0,986300,5,44.0,5.0,Active
+EMP1916,POOJA VERMA,Female,24,Engineering,Analyst,Bangalore,High School,2019-02-26,3.0,891200,3,33.0,13.0,Active
+EMP1151,AARAV JOSHI,Male,30,HR,Analyst,Hyderabad,,2016-04-06,9.0,535700,5,78.0,12.0,Resigned
+EMP1431,Ananya Mishra,Female,51,Marketing,Analyst,Mumbai,Master's,14 Dec 2016,4.0,657400,4,3.0,1.0,Active
+EMP1330,  Ishaan Agarwal  ,male,45,Finance,Lead,Delhi,Bachelor's,2024-10-14,24.0,1327400,3,48.0,10.0,Active
+EMP1569,Manpreet Kaur,Female,31,I.T. Support,Analyst,Jalandhar,Bachelor's,2017-05-26,10.0,652100,4,30.0,2.0,Active
+EMP1615,Nikhil Agarwal,Female,38,Sales,Senior Analyst,Bangalore,Master's,2023-03-09,17.0,866200,5,27.0,16.0,Resigned
+EMP1384,Diya Reddy,Male,52,hr ,Associate,Jalandhar,Master's,2017-05-18,26.0,842900,5,40.0,1.0,Active
+EMP1755,Meera Gupta,Female,34,Operations,Analyst,Mumbai,Master's,,13.0,700200,1,62.0,20.0,Active
+EMP1365,Gurpreet Nair,Male,50,Marketing,Analyst,Pune,Bachelor's,15/09/2016,24.0,987400,3,36.0,12.0,active
+EMP1281,Rahul Kumar,Male,50,Engineering,Associate,Hyderabad,PhD,2018-11-10,,1013600,3,2.0,7.0,active
+EMP1006,Manpreet Mishra,Male,44,Sales,Analyst,Hyderabad,,2019-08-07,16.0,839300,5,29.0,10.0,Active
+EMP1929,Sneha Agarwal,Female,50,Marketing,Manager,Mumbai,,04 Nov 2021,16.0,837600,5,12.0,16.0,Resigned
+EMP1534,Meera Sharma,Female,25,I.T. Support,Senior Analyst,Hyderabad,Master's,2023-03-31,,525800,2,9.0,24.0,Active
+EMP1748,Amit Mishra,M,56,Sales,Analyst,Jalandhar,Bachelor's,04 Oct 2015,25.0,"1,096,300",4,36.0,6.0,active
+EMP1482,Yash Chopra,Male,52,Engineering,Manager,Jalandhar,Bachelor's,2015-04-18,0.0,878900,3,62.0,0.0,Active
+EMP1417,Tanvi Mishra,Male,55,Finance,Senior Analyst,new delhi,Master's,2015-07-27,0.0,778800,4,29.0,15.0,Active
+EMP1207,Aarav Bansal,F,52,Sales,Associate,Bangalore,Bachelor's,2023-12-22,25.0,"₹1,048,800",3,,18.0,Active
+EMP1526,Sneha Das,Male,27,IT-Support,Associate,Chennai,,2018-05-20,6.0,535900,3,54.0,10.0,Active
+EMP1218,Pooja Iyer,Male,59,I.T. Support,Associate,Hyderabad,Bachelor's,2017-11-24,28.0,796900,4,62.0,9.0,Active
+EMP1239,Simran Singh,Female,23,  Finance,Analyst,Hyderabad,Master's,2015-09-05,0.0,735800,3,67.0,18.0,Active
+EMP1853,Isha Iyer,Male,35,Engineering,Analyst,Mumbai,Master's,28 Jan 2023,3.0,975900,3,14.0,19.0,Active
+EMP1355,Harpreet Kaur,Male,38,Operations,Analyst,Jalandhar,Master's,12/09/2020,,"₹677,500",3,77.0,,Active
+EMP1580,Pooja Jain,Male,55,hr ,Senior Analyst,Mumbai,Bachelor's,2022-06-23,15.0,N/A,4,,24.0,Active
+EMP1192,Aarav Singh,Male,47,Marketing,Analyst,Mumbai,Master's,2021-09-06,12.0,670000,5,53.0,11.0,Active
+EMP1280,AMIT SHARMA,Female,25,Sales,Senior Analyst,Pune,Bachelor's,29/08/2016,4.0,604500,3,7.0,4.0,Active
+EMP1191,Yash Gupta,,47,Finance,Associate,new delhi,Bachelor's,30 Mar 2021,11.0,911000,2,71.0,21.0,Active
+EMP1499,Yash Kaur,Female,39,Sales,Manager,Chandigarh,Master's,2024-07-14,11.0,"756,500",,64.0,1.0,Active
+EMP1484,Riya Sharma,Male,37,Operations,Senior Analyst,Mumbai,Bachelor's,2023-07-09,12.0,702500,3,47.0,4.0,Active
+EMP1451,Kavya Joshi,Female,24,marketing ,Analyst,Chandigarh,Master's,2023-09-09,3.0,528100,5,31.0,3.0,Active
+EMP1132,Isha Chopra,Female,50,I.T. Support,Associate,Pune,Bachelor's,2021-01-28,9.0,"600,000",5,74.0,0.0,Active
+EMP1565,Priya Bansal,Male,31,Sales,Manager,Chennai,Bachelor's,2019-08-01,10.0,"779,000",4,,9.0,active
+EMP1446,Sneha Das,Female,34,HR,Senior Analyst,Hyderabad,Bachelor's,2021-08-17,1.0,432400,4,,2.0,Active
+EMP1252,Saanvi Jain,Male,,Sales,Associate,Delhi,Bachelor's,2018-05-16,6.0,701400,4,13.0,10.0,Active
+EMP1262,Arjun Patel,Male,50,Sales,Associate,Chandigarh,Master's,2022-02-23,9.0,824600,5,45.0,23.0,Active
+EMP1567,Vikram Verma,Female,27,Engineering,Analyst,Mumbai,Bachelor's,15 Jul 2023,2.0,929900,,17.0,12.0,active
+EMP1263,Riya Singh,Female,54,Engineering,Analyst,Pune,Bachelor's,09/10/2016,19.0,1226800,4,56.0,22.0,Active
+EMP1070,Isha Gupta,Male,38,,Associate,Delhi,Bachelor's,2018-09-17,11.0,"₹610,400",4,58.0,17.0,Active
+EMP1272,Nikhil Verma,Male,46,Operations,Senior Analyst,Delhi,,2020-01-22,8.0,586200,3,55.0,7.0,Active
+EMP1112,  Gurpreet Patel  ,F,24,ENGINEERING,Senior Analyst,Mumbai,Master's,30 Jul 2023,3.0,1182600,3,1.0,0.0,active
+EMP1327,Amit Kaur,Male,30,engineering ,Manager,Hyderabad,Bachelor's,2016-04-13,9.0,1203700,,74.0,5.0,Terminated
+EMP1115,Neha Joshi,Male,40,IT-Support,Senior Analyst,Jalandhar,Bachelor's,2018-04-13,17.0,723800,2,25.0,7.0,Active
+EMP1323,Neha Kaur,Female,46,Engineering,Manager,Bangalore,Master's,25/02/2015,16.0,1436900,1,79.0,13.0,Active
+EMP1614,Diya Mehta,Male,50,  Engineering,Senior Analyst,Mumbai,Bachelor's,2022-08-11,13.0,"₹1,403,900",,55.0,10.0,Active
+EMP1732,Tanvi Singh,Female,37,Finance,Analyst,Hyderabad,Bachelor's,2018-08-26,16.0,1051700,2,24.0,21.0,Active
+EMP1825,Ishaan Sharma,Female,56,Marketing,Analyst,Pune,Bachelor's,2020-03-19,13.0,801500,3,32.0,15.0,Active
+EMP1507,  Sneha Yadav  ,Female,52,I.T. Support,Manager,Chennai,Master's,2022-06-03,10.0,660700,,67.0,20.0,active
+EMP1685,Sahil Patel,Male,27,Marketing,Associate,Chennai,Master's,2017-09-01,6.0,702800,,5.0,16.0,Terminated
+EMP1885,Meera Reddy,Male,37,Engineering,Associate,Bengaluru,Master's,15/06/2016,16.0,1295400,4,55.0,8.0,Active
+EMP1530,Jaspreet Bansal,Female,36,FINANCE,Associate,Pune,High School,29/09/2021,11.0,"972,700",1,23.0,14.0,Active
+EMP1974,Aarav Patel,Male,25,Sales,Associate,Mumbai,Master's,2018-12-23,0.0,"638,500",3,52.0,19.0,Active
+EMP1768,Diya Singh,Male,52,Operations,Senior Analyst,Delhi,Master's,2018-07-10,18.0,697300,5,6.0,14.0,Resigned
+EMP1457,Pooja Jain,Female,23,Engineering,Manager,Chennai,Bachelor's,2023-12-07,2.0,"₹1,040,000",3,,23.0,Active
+EMP1619,Saanvi Sharma,Female,25,IT-Support,Lead,Pune,Bachelor's,2022-06-10,4.0,553100,4,2.0,24.0,Resigned
+EMP1590,Vikram Iyer,Male,26,Operations,Manager,Hyderabad,Bachelor's,2016-01-03,3.0,581000,3,12.0,19.0,Active
+EMP1673,Tanvi Agarwal,Male,22,Sales,Analyst,Delhi,,2023-08-13,1.0,739700,4,-10.0,20.0,Active
+EMP1278,Manpreet Joshi,Male,59,Operations,Analyst,Mumbai,Bachelor's,2016-10-14,4.0,"₹617,000",3,38.0,7.0,Resigned
+EMP1863,Yash Chopra,Female,-1,Engineering,Analyst,Jalandhar,,2017-06-11,13.0,1513000,4,44.0,0.0,Active
+EMP1715,Rahul Kumar,Male,,Engineering,Manager,Bangalore,Bachelor's,2020-01-24,11.0,1179500,,19.0,2.0,Active
+EMP1002,Priya Joshi,Male,57,IT-Support,Associate,Bangalore,Master's,2021-04-05,2.0,507000,3,45.0,0.0,Active
+EMP1229,Tanvi Singh,Female,53,Marketing,Analyst,Chandigarh,Bachelor's,2021-03-07,12.0,730500,3,32.0,3.0,Active
+EMP1775,Saanvi Joshi,Male,29,Sales,Analyst,Mumbai,Master's,2016-07-22,3.0,"674,500",,17.0,14.0,active
+EMP1472,ANANYA SINGH,Male,49,Marketing,Analyst,Hyderabad,Bachelor's,2023-12-15,18.0,792600,3,44.0,24.0,Resigned
+EMP1894,Rahul Mishra,Male,45,IT-Support,Lead,Hyderabad,Bachelor's,20 Apr 2020,15.0,719300,4,0.0,15.0,active
+EMP1943,Simran Nair,Male,,Engineering,Senior Analyst,Bangalore,,2015-06-18,18.0,1246300,2,12.0,20.0,active
+EMP1804,Rohan Singh,Male,22,engineering ,Associate,Chennai,High School,2021-12-05,1.0,796700,3,63.0,16.0,Active
+EMP1199,,M,32,,Lead,Jalandhar,Master's,2019-09-06,4.0,622400,3,47.0,23.0,Active
+EMP1371,Simran Mehta,Female,31,Engineering,Associate,Chandigarh,Bachelor's,2015-02-24,10.0,951500,3,,23.0,Resigned
+EMP1945,Ishaan Gupta,Male,49,Sales,Manager,Pune,Bachelor's,2020-04-11,28.0,1127200,4,41.0,10.0,Active
+EMP1570,Sahil Patel,Female,52,HR,Senior Analyst,Jalandhar,Bachelor's,2015-11-22,5.0,"₹538,100",4,68.0,15.0,Active
+EMP1437,Harpreet Kaur,Female,47,Marketing,Analyst,Jalandhar,Master's,21/12/2015,5.0,590900,3,61.0,10.0,active
+EMP1724,Manpreet Singh,Female,22,Engineering,Manager,Jalandhar,Bachelor's,31/10/2017,1.0,801700,4,55.0,12.0,Active
+EMP1065,Amit Chopra,Female,42,IT Support,Analyst,new delhi,Master's,2020-02-11,3.0,497600,4,31.0,14.0,Active
+EMP1307,Harpreet Malhotra,Male,27,Sales,Associate,Hyderabad,Bachelor's,2018-07-21,6.0,668000,5,3.0,22.0,Active
+EMP1040,Yash Nair,Male,37,engineering ,Analyst,new delhi,High School,30 Mar 2021,13.0,"₹1,468,200",5,70.0,16.0,Active
+EMP1142,  NEHA IYER  ,Female,39,Operations,Lead,Hyderabad,Bachelor's,2023-01-06,2.0,497800,3,10.0,4.0,Active
+EMP1815,  Pooja Joshi  ,Male,24,Finance,Analyst,Hyderabad,Bachelor's,22 Feb 2021,3.0,728500,2,66.0,17.0,Resigned
+EMP1728,Isha Jain,Female,34,Sales,Senior Analyst,Jalandhar,Bachelor's,2024-10-08,13.0,860700,,7.0,9.0,Active
+EMP1976,Aditya Jain,Male,46,Marketing,Associate,Bengaluru,Bachelor's,2020-04-08,13.0,678900,3,67.0,7.0,Active
+EMP1557,Ishaan Jain,Female,35,Engineering,Lead,Bangalore,Bachelor's,19/02/2022,14.0,1252200,2,16.0,23.0,Terminated
+EMP1374,Arjun Kumar,F,47,Sales,Analyst,Jalandhar,Bachelor's,2021-05-01,3.0,636400,3,26.0,16.0,Active
+EMP1712,Rohan Yadav,Female,52,Engineering,Lead,Chandigarh,PhD,2023-04-19,10.0,1164100,4,,2.0,Active
+EMP1620,Sneha Mishra,Female,59,operations ,Senior Analyst,Delhi,Master's,2023-01-15,25.0,868200,3,63.0,20.0,Active
+EMP1273,Priya Chopra,Male,37,OPERATIONS,Senior Analyst,Chennai,Bachelor's,2017-08-03,16.0,731700,5,39.0,13.0,Active
+EMP1765,ADITYA SHARMA,Female,37,I.T. Support,Senior Analyst,Mumbai,High School,2022-09-27,16.0,"740,000",2,26.0,,Active
+EMP1907,Sahil Singh,female,58,HR,Manager,Pune,Bachelor's,2015-06-14,,678300,3,4.0,24.0,Active
+EMP1707,Pooja Mishra,Male,,Engineering,Senior Analyst,Delhi,Master's,2017-06-23,12.0,1044100,1,38.0,4.0,Active
+EMP1941,Ishaan Yadav,Female,33,Engineering,Associate,Jalandhar,Master's,2018-10-20,12.0,1266600,,50.0,11.0,Resigned
+EMP1177,ISHA DAS,Male,33,Operations,Analyst,new delhi,Bachelor's,2019-10-29,10.0,663600,5,49.0,11.0,Active
+EMP1300,Vikram Mishra,Male,-1,IT-Support,Lead,Jalandhar,Bachelor's,2024-09-15,22.0,833300,3,55.0,14.0,Active
+EMP1037,Harpreet Jain,Male,27,HR,Associate,Delhi,Master's,2016-06-08,6.0,451400,3,29.0,8.0,Resigned
+EMP1353,Aarav Chopra,Male,49,Finance,Analyst,Chennai,Bachelor's,2016-08-16,21.0,1094000,3,21.0,15.0,Active
+EMP1202,Rahul Kaur,Male,51,Operations,Manager,Chennai,Bachelor's,19 Jan 2019,22.0,766700,,-10.0,18.0,Active
+EMP1720,Jaspreet Kaur,Female,46,Finance,Senior Analyst,,Bachelor's,2019-08-20,16.0,1104700,3,60.0,20.0,Terminated
+EMP1236,Priya Jain,Male,35,Engineering,Lead,new delhi,Master's,2024-07-25,14.0,1219200,1,14.0,5.0,Active
+EMP1149,  Saanvi Sharma  ,Female,26,Engineering,Associate,Delhi,Bachelor's,19 Mar 2018,5.0,953900,3,0.0,24.0,Active
+EMP1986,Harpreet Patel,Female,33,HR,Associate,Pune,Master's,2019-08-06,12.0,587600,3,26.0,0.0,Active
+EMP1447,  Manpreet Malhotra  ,Female,43,Sales,Senior Analyst,Mumbai,Master's,2023-10-05,4.0,676700,4,31.0,23.0,Active
+EMP1217,Neha Singh,Female,38,IT Support,Associate,Jalandhar,Bachelor's,2019-03-25,11.0,599800,4,25.0,15.0,Active
+EMP1743,Diya Sharma,Female,38,Operations,Analyst,Delhi,Bachelor's,2017-11-07,1.0,449400,4,3.0,13.0,Active
+EMP1492,Pooja Bansal,Female,36,HR,Manager,new delhi,Master's,2015-01-11,7.0,494500,5,0.0,12.0,Active
+EMP1094,  Rohan Patel  ,Male,56,IT-Support,Analyst,Bangalore,Bachelor's,2021-12-28,17.0,839700,5,21.0,5.0,Active
+EMP1722,Diya Sharma,Male,50,Sales,Manager,,High School,2020-08-14,4.0,750900,3,69.0,17.0,Active
+EMP1498,Sneha Reddy,Male,26,Operations,Analyst,Chennai,Bachelor's,28 Jun 2015,5.0,587500,4,45.0,0.0,Terminated
+EMP1302,Nikhil Kaur,Female,44,Sales,Associate,Hyderabad,High School,17/04/2016,8.0,807800,3,67.0,5.0,Active
+EMP1942,  VIKRAM KUMAR  ,Female,57,operations ,Associate,Jalandhar,Master's,31 Oct 2018,1.0,516100,9,16.0,5.0,Active
+EMP1318,Rohan Mehta,Female,31,SALES,Associate,Mumbai,Bachelor's,19 Sep 2022,9.0,813000,2,34.0,6.0,active
+EMP1737,Isha Patel,Male,42,Finance,Senior Analyst,Bengaluru,Bachelor's,06 Apr 2016,16.0,1070600,4,47.0,8.0,active
+EMP1104,Rohan Mishra,Female,48,finance ,Senior Analyst,Mumbai,Master's,2018-04-05,,743200,4,53.0,23.0,Active
+EMP1388,Priya Singh,Female,33,Marketing,Analyst,Jalandhar,Bachelor's,2016-08-17,12.0,747700,4,31.0,21.0,Active
+EMP1478,PRIYA MALHOTRA,Male,37,Sales,Lead,Pune,Master's,2016-08-28,14.0,838700,4,2.0,18.0,Active
+EMP1511,Sahil Yadav,Female,43,Sales,Senior Analyst,Delhi,Bachelor's,2021-01-03,22.0,980200,5,72.0,5.0,Active
+EMP1422,Aarav Sharma,Male,44,Operations,Senior Analyst,Mumbai,Bachelor's,2023-10-08,14.0,730200,3,29.0,3.0,Active
+EMP1387,Tanvi Das,Female,-1,HR,Lead,Bengaluru,Master's,,14.0,"552,100",3,17.0,23.0,Active
+EMP1591,Harpreet Nair,Male,33,Operations,Analyst,Hyderabad,Master's,2021-03-01,12.0,582500,3,58.0,10.0,Active
+EMP1390,Sahil Malhotra,Male,31,Finance,Associate,Jalandhar,Bachelor's,22 Jan 2015,3.0,840300,4,23.0,3.0,Active
+EMP1831,Ishaan Chopra,Female,29,Sales,Senior Analyst,Bengaluru,Master's,2020-11-10,4.0,633600,5,78.0,20.0,Active
+EMP1352,Ananya Chopra,Female,26,Engineering,Associate,Bengaluru,Master's,2020-09-20,,970200,4,21.0,17.0,Active
+EMP1193,Aditya Yadav,Male,29,HR,Senior Analyst,Chennai,Master's,08 Jan 2024,1.0,449100,4,23.0,1.0,Active
+EMP1235,  Manpreet Yadav  ,female,43,Operations,Associate,Chandigarh,Master's,2023-03-28,3.0,527400,5,,8.0,Active
+EMP1790,Saanvi Gupta,F,,Operations,Associate,Chennai,Bachelor's,2021-11-23,1.0,468800,,62.0,0.0,Active
+EMP1917,PRIYA SINGH,Female,54,Operations,Analyst,Delhi,PhD,2021-08-02,15.0,"785,100",4,8.0,16.0,Active
+EMP1480,  Diya Nair  ,Female,52,Sales,Analyst,Bengaluru,Master's,2017-05-07,28.0,1185700,5,43.0,22.0,Active
+EMP1848,Rahul Singh,Male,50,Operations,Associate,Bengaluru,Master's,2018-01-24,7.0,"643,500",3,6.0,3.0,active
+EMP1055,Saanvi Mishra,Male,40,  Sales,Analyst,Pune,Master's,14/12/2016,3.0,669900,,61.0,18.0,Active
+EMP1116,Aarav Mishra,Female,,Engineering,Associate,Delhi,Bachelor's,26 May 2018,7.0,"1,015,200",3,49.0,22.0,Active
+EMP1840,Yash Sharma,Male,55,Operations,Senior Analyst,Bangalore,Bachelor's,2020-04-02,3.0,473500,3,45.0,5.0,Active
+EMP1998,Amit Das,Male,49,IT-Support,Analyst,Delhi,High School,2018-07-10,7.0,553400,4,53.0,9.0,Terminated
+EMP1674,Manpreet Chopra,Female,46,Finance,Senior Analyst,Jalandhar,Bachelor's,2023-09-28,16.0,971200,3,20.0,,active
+EMP1801,Nikhil Patel,Male,44,Sales,Associate,Chandigarh,Master's,2023-03-19,4.0,577500,,28.0,12.0,Active
+EMP1120,Diya Chopra,Female,45,Engineering,Associate,Hyderabad,Bachelor's,21 Jul 2017,22.0,1335100,4,70.0,2.0,Resigned
+EMP1760,Tanvi Agarwal,Male,28,Marketing,Lead,Jalandhar,,2017-01-06,7.0,646500,5,10.0,16.0,Terminated
+EMP1793,Nikhil Verma,Female,46,I.T. Support,Associate,Mumbai,Master's,2016-02-24,23.0,910300,2,46.0,13.0,Active
+EMP1621,Yash Jain,Male,30,it support ,Associate,Chennai,Bachelor's,2020-01-24,4.0,"475,300",1,10.0,22.0,Terminated
+EMP1062,Tanvi Chopra,Male,36,Sales,Associate,Mumbai,Bachelor's,2019-09-09,1.0,580000,2,61.0,17.0,Resigned
+EMP1486,Rahul Jain,Male,34,Operations,Senior Analyst,Hyderabad,Master's,,5.0,"627,000",3,52.0,7.0,Active
+EMP1453,Priya Kumar,Male,35,Operations,Associate,Chennai,PhD,2021-05-30,14.0,681900,4,9.0,17.0,Terminated
+EMP1515,Rahul Kumar,Female,58,Operations,Senior Analyst,Hyderabad,Bachelor's,2019-11-11,,490700,5,,6.0,Resigned
+EMP1223,Arjun Das,Male,51,ENGINEERING,Senior Analyst,Chandigarh,Master's,2022-01-03,,"1,179,800",2,59.0,6.0,Active
+EMP1221,Ananya Jain,Male,31,Sales,Manager,Bangalore,Bachelor's,19/06/2015,2.0,"683,500",,61.0,7.0,Active
+EMP1833,MANPREET BANSAL,Female,47,Operations,Analyst,Chennai,Bachelor's,2022-11-12,13.0,667900,4,70.0,23.0,Active
+EMP1465,Amit Bansal,Male,50,Marketing,Senior Analyst,Pune,High School,2021-09-16,24.0,979700,3,26.0,23.0,Active
+EMP1052,Jaspreet Mishra,Male,50,Sales,Senior Analyst,Hyderabad,High School,2024-03-05,23.0,"₹1,020,100",4,45.0,17.0,Active
+EMP1924,Sneha Kumar,Male,46,HR,Associate,,Master's,2024-09-10,9.0,565000,,22.0,13.0,Active
+EMP1485,SAANVI NAIR,Male,23,Sales,Senior Analyst,Hyderabad,Bachelor's,2022-10-06,1.0,524900,4,65.0,24.0,Active
+EMP1997,Manpreet Sharma,Male,54,Engineering,Analyst,Chandigarh,Bachelor's,2023-06-28,11.0,1114100,3,18.0,13.0,Active
+EMP1729,Rohan Kaur,Male,46,Operations,Senior Analyst,Pune,Bachelor's,2021-08-19,25.0,927200,5,59.0,13.0,Active
+EMP1155,Simran Bansal,Male,54,Operations,Analyst,Chennai,Master's,2021-09-02,10.0,661200,3,2.0,6.0,Active
+EMP1878,Meera Malhotra,Female,28,Finance,Associate,Bangalore,Bachelor's,2024-07-07,7.0,"843,400",3,6.0,4.0,Active
+EMP1703,Meera Joshi,Female,56,Operations,Senior Analyst,Delhi,Bachelor's,2023-07-06,27.0,"₹926,900",5,67.0,22.0,Active
+EMP1248,Ananya Reddy,Male,27,Sales,Manager,Hyderabad,Master's,2024-02-18,6.0,649800,3,78.0,23.0,Active
+EMP1441,Neha Kumar,Male,22,  Engineering,Associate,Mumbai,High School,2022-07-11,1.0,796600,,15.0,7.0,Active
+EMP1702,ISHAAN KUMAR,M,31,Sales,Analyst,Jalandhar,,07 May 2023,10.0,"₹829,600",1,54.0,10.0,active
+EMP1117,Rahul Agarwal,Female,46,HR,Senior Analyst,Hyderabad,Bachelor's,2021-08-10,24.0,828700,4,68.0,17.0,Active
+EMP1571,Riya Yadav,Female,53,Finance,Associate,Mumbai,,2022-04-09,,1007300,3,77.0,4.0,Active
+EMP1731,Vivaan Verma,Female,54,Engineering,Manager,Delhi,,2018-04-10,10.0,1103800,3,37.0,24.0,Active
+EMP1291,Ananya Verma,Male,39,Marketing,Senior Analyst,Bengaluru,High School,2017-03-30,18.0,892600,3,20.0,14.0,Resigned
+EMP1922,Manpreet Malhotra,Male,40,Engineering,Analyst,Pune,Master's,2015-10-15,4.0,988100,3,22.0,11.0,Active
+EMP1381,Yash Iyer,Male,51,Engineering,Manager,Delhi,Bachelor's,2020-05-18,25.0,1609200,4,2.0,16.0,Resigned
+EMP1655,Sneha Patel,F,40,I.T. Support,Associate,Pune,High School,12 Jun 2017,17.0,"₹640,400",4,11.0,14.0,Resigned
+EMP1200,Isha Mishra,Male,57,Engineering,Senior Analyst,Hyderabad,PhD,2024-09-05,16.0,1287300,3,2.0,19.0,Active
+EMP1782,Amit Jain,F,25,Marketing,Lead,Delhi,PhD,12 May 2023,4.0,578700,2,36.0,2.0,Active
+EMP1991,Vivaan Mishra,Female,50,  Operations,Analyst,,Master's,2018-09-16,0.0,"₹554,900",5,27.0,13.0,Resigned
+EMP1505,Saanvi Mishra,Male,55,HR,Analyst,Mumbai,Bachelor's,27 Jun 2022,12.0,99000000,3,72.0,18.0,Active
+EMP1837,Gurpreet Das,Female,44,Engineering,Associate,Delhi,Master's,25/07/2023,23.0,1476400,3,,8.0,Active
+EMP1148,Tanvi Nair,Female,59,Operations,Manager,Delhi,Bachelor's,2023-05-15,3.0,526900,5,1.0,19.0,Active
+EMP1340,Gurpreet Singh,Male,42,,Analyst,Jalandhar,,2024-07-22,19.0,1402000,4,42.0,20.0,Active
+EMP1154,Arjun Singh,Female,24,Finance,Associate,Hyderabad,Bachelor's,2020-11-18,3.0,823600,3,52.0,20.0,Active
+EMP1404,Karan Das,male,36,Operations,Manager,Chandigarh,Master's,21/03/2023,9.0,619700,3,,21.0,Resigned
+EMP1611,  YASH BANSAL  ,female,,,Analyst,Mumbai,Master's,2022-03-01,,613200,3,54.0,2.0,Active
+EMP1958,Saanvi Jain,Female,25,Engineering,Associate,Hyderabad,Bachelor's,2015-02-18,4.0,"998,400",2,31.0,20.0,Active
+EMP1861,Simran Agarwal,Female,46,Finance,Associate,Bangalore,High School,2024-10-12,12.0,906600,4,23.0,0.0,Active
+EMP1322,Jaspreet Patel,M,51,Sales,Senior Analyst,Pune,Master's,2020-02-28,0.0,-50000,3,13.0,14.0,Active
+EMP1662,Tanvi Kumar,male,150,Sales,Manager,Pune,Bachelor's,17 Sep 2023,2.0,527500,3,35.0,2.0,Active
+EMP1642,Karan Sharma,Male,57,Finance,Manager,Jalandhar,Bachelor's,26/12/2017,7.0,823000,4,49.0,0.0,Active
+EMP1082,Priya Yadav,Male,32,Marketing,Senior Analyst,Chennai,Master's,16 Jul 2021,11.0,775900,4,52.0,0.0,Active
+EMP1537,Rahul Kumar,male,27,  Sales,Analyst,Chandigarh,Bachelor's,2018-06-19,1.0,552700,4,78.0,18.0,Active
+EMP1464,Priya Chopra,Male,35,Engineering,Senior Analyst,Hyderabad,Bachelor's,2016-05-05,14.0,1277700,2,11.0,15.0,Active
+EMP1736,NEHA GUPTA,Female,36,Engineering,Associate,Hyderabad,Bachelor's,22/03/2016,11.0,1173600,3,67.0,13.0,active
+EMP1721,Yash Nair,Female,44,OPERATIONS,Analyst,Mumbai,Bachelor's,05 Dec 2020,10.0,653400,2,49.0,4.0,Active
+EMP1333,Sneha Joshi,Female,54,Engineering,Associate,Bengaluru,Master's,2017-07-14,18.0,1411400,5,61.0,17.0,Active
+EMP1010,Sneha Reddy,Male,36,hr ,Associate,Chennai,,2020-03-21,4.0,"458,800",4,50.0,0.0,Active
+EMP1470,  Harpreet Nair  ,,30,Sales,Analyst,Chennai,Master's,2019-10-27,2.0,"₹573,400",4,42.0,0.0,active
+EMP1032,Priya Patel,Male,43,Sales,Associate,Pune,Master's,2021-02-12,22.0,953700,4,3.0,12.0,Active
+EMP1879,Pooja Chopra,Female,23,HR,Analyst,Bangalore,Master's,2023-03-29,2.0,"₹410,500",3,49.0,4.0,Active
+EMP1962,Meera Singh,F,46,Engineering,Senior Analyst,Jalandhar,Bachelor's,2016-04-30,2.0,956300,1,11.0,20.0,active
+EMP1382,Meera Mishra,Female,58,Engineering,Lead,Hyderabad,,03 Nov 2015,6.0,996200,,6.0,24.0,Active
+EMP1858,Simran Reddy,Female,34,Marketing,Senior Analyst,Bangalore,Bachelor's,18 Jun 2017,13.0,776400,3,17.0,14.0,Active
+EMP1609,NIKHIL NAIR,Female,47,Sales,Associate,Delhi,Master's,2020-01-06,21.0,984000,2,17.0,18.0,Active
+EMP1987,Amit Verma,Female,24,FINANCE,Analyst,Delhi,Bachelor's,2023-12-13,3.0,736600,1,69.0,22.0,Active
+EMP1996,Saanvi Malhotra,Male,22,Marketing,Associate,Mumbai,PhD,2015-08-16,1.0,551000,3,,1.0,active
+EMP1378,Manpreet Reddy,Female,54,Engineering,Analyst,Jalandhar,Bachelor's,2016-01-12,23.0,1487600,4,32.0,10.0,Active
+EMP1089,Riya Kaur,Male,39,Sales,Manager,Hyderabad,Master's,2020-06-05,15.0,882600,3,44.0,23.0,Active
+EMP1213,Tanvi Yadav,,58,Sales,Analyst,Pune,Master's,2015-07-27,29.0,1288200,,62.0,6.0,Active
+EMP1455,  Jaspreet Kumar  ,Male,54,Finance,Senior Analyst,Mumbai,Bachelor's,07/03/2018,9.0,957900,3,21.0,4.0,Active
+EMP1133,Neha Patel,Male,25,IT-Support,Associate,Bangalore,Bachelor's,2021-07-12,4.0,528600,3,2.0,3.0,Active
+EMP1346,Riya Iyer,Male,,Operations,Senior Analyst,Bangalore,Bachelor's,2021-03-18,23.0,894500,3,48.0,4.0,Resigned
+EMP1810,Rohan Sharma,Female,30,HR,Analyst,Jalandhar,Bachelor's,2017-08-22,3.0,521000,3,28.0,24.0,Active
+EMP1007,Gurpreet Mishra,Male,38,Engineering,Associate,Mumbai,Bachelor's,03 Mar 2021,4.0,1024100,1,35.0,0.0,Active
+EMP1677,Kavya Jain,Female,51,Operations,Analyst,Chennai,High School,2019-09-01,4.0,"₹547,700",5,59.0,10.0,active
+EMP1320,Harpreet Iyer,M,25,HR,Associate,Pune,Master's,2022-04-24,4.0,542500,4,62.0,17.0,Active
+EMP1855,Meera Jain,Male,49,IT-Support,Associate,Mumbai,Master's,2023-01-21,11.0,"₹651,100",3,35.0,5.0,Active
+EMP1187,Sahil Verma,Male,37,Finance,Manager,Mumbai,Bachelor's,03/02/2015,16.0,949900,5,64.0,24.0,Active
+EMP1552,Arjun Kumar,Male,57,Marketing,Analyst,Bengaluru,Bachelor's,2021-10-22,19.0,818500,3,35.0,21.0,Resigned
+EMP1304,Isha Joshi,female,26,Sales,Senior Analyst,Bangalore,Master's,25/03/2022,5.0,"₹693,100",5,33.0,17.0,Active
+EMP1031,Meera Das,Male,32,Finance,Associate,Chennai,Bachelor's,2024-09-02,1.0,731700,5,40.0,6.0,Active
+EMP1671,Ananya Chopra,Female,25,Sales,Senior Analyst,Delhi,Master's,2015-12-14,4.0,765200,3,27.0,17.0,Active
+EMP1240,Saanvi Yadav,Male,29,Engineering,Manager,Bengaluru,Bachelor's,2021-03-27,6.0,1042400,3,43.0,9.0,active
+EMP1795,  Manpreet Patel  ,Female,,Finance,Senior Analyst,Chandigarh,,2023-04-15,4.0,792500,5,5.0,18.0,Active
+EMP1174,Ishaan Kumar,Male,59,Sales,Senior Analyst,Delhi,Master's,2015-09-07,3.0,635700,4,48.0,5.0,Active
+EMP1245,  Riya Joshi  ,F,52,engineering ,Analyst,Jalandhar,High School,2021-04-28,20.0,1283400,2,8.0,17.0,Active
+EMP1056,Amit Jain,Female,52,IT-Support,Senior Analyst,new delhi,Master's,2016-04-19,17.0,660000,4,57.0,8.0,Active
+EMP1583,Aarav Reddy,,33,,Senior Analyst,Delhi,High School,2021-10-22,12.0,1349100,3,40.0,23.0,Active
+EMP1820,GURPREET VERMA,Female,26,Engineering,Senior Analyst,Bengaluru,High School,2022-02-02,5.0,1059400,1,75.0,23.0,active
+EMP1145,Nikhil Mehta,Male,150,I.T. Support,Senior Analyst,Hyderabad,PhD,2019-12-10,0.0,430200,2,6.0,5.0,active
+EMP1090,YASH KUMAR,Female,35,Sales,Manager,new delhi,Bachelor's,2020-09-11,13.0,"892,500",3,72.0,19.0,Active
+EMP1392,Rahul Chopra,Female,52,Sales,Lead,Jalandhar,Bachelor's,2016-09-22,14.0,880900,2,24.0,18.0,Active
+EMP1310,  Neha Jain  ,Male,41,IT-Support,Lead,,Bachelor's,2024-06-20,6.0,547900,2,16.0,7.0,active
+EMP1359,ROHAN CHOPRA,Male,42,Engineering,Senior Analyst,Jalandhar,Bachelor's,2018-08-25,12.0,1273500,2,77.0,9.0,Active
+EMP1093,Diya Reddy,Male,31,engineering ,Lead,Mumbai,Bachelor's,2024-07-29,10.0,"₹1,153,700",4,42.0,17.0,Active
+EMP1758,Rahul Sharma,Male,25,Marketing,Lead,Mumbai,Bachelor's,07 Sep 2024,4.0,640900,4,42.0,9.0,Active
+EMP1898,Isha Kumar,Female,,Finance,Associate,Pune,Master's,2022-08-08,,987900,5,,8.0,Active
+EMP1376,Aditya Iyer,Female,41,Operations,Associate,Mumbai,Bachelor's,2024-06-30,20.0,797500,,53.0,12.0,Resigned
+EMP1243,Meera Kaur,male,41,Engineering,Associate,Chandigarh,Bachelor's,2018-01-27,10.0,1122800,1,59.0,14.0,Active
+EMP1900,Vivaan Jain,Female,41,Sales,Associate,Mumbai,Master's,15 Dec 2023,3.0,"592,100",3,77.0,24.0,Active
+EMP1087,Harpreet Jain,Female,28,Sales,Analyst,Bengaluru,Master's,2020-11-29,7.0,715000,5,78.0,11.0,Active
+EMP1214,Aarav Agarwal,Male,43,IT-Support,Associate,,Bachelor's,2019-09-09,0.0,"₹521,100",,11.0,23.0,Active
+EMP1444,Aarav Mehta,Female,56,Sales,Manager,Pune,Bachelor's,2018-01-15,8.0,668800,3,20.0,8.0,Active
+EMP1173,Isha Iyer,Female,35,Engineering,Lead,Chennai,Bachelor's,2020-08-09,14.0,1339100,3,11.0,23.0,Active
+EMP1425,Isha Yadav,female,59,Marketing,Analyst,Hyderabad,Bachelor's,08 Sep 2024,11.0,711900,2,34.0,16.0,Active
+EMP1846,Simran Reddy,Female,51,Engineering,Senior Analyst,Mumbai,Master's,2023-02-07,12.0,1275900,3,75.0,16.0,Active
+EMP1118,Simran Nair,Female,22,engineering ,Associate,Hyderabad,Bachelor's,2017-11-21,1.0,887400,3,20.0,14.0,active
+EMP1119,Arjun Malhotra,Female,54,ENGINEERING,Associate,Bengaluru,Bachelor's,21/06/2016,26.0,1685800,,71.0,22.0,Active
+EMP1696,Isha Agarwal,M,33,Operations,Associate,Pune,Bachelor's,2021-12-21,12.0,"₹610,300",2,36.0,4.0,Active
+EMP1000,Aditya Mishra,female,51,Operations,Manager,Pune,High School,2023-05-15,15.0,806900,5,6.0,24.0,Active
+EMP1394,Amit Sharma,Male,34,Finance,Senior Analyst,Delhi,,2020-10-05,13.0,866500,2,53.0,19.0,Active
+EMP1401,Sneha Iyer,Female,56,Operations,Manager,Mumbai,Bachelor's,2023-02-13,15.0,626000,3,12.0,0.0,Resigned
+EMP1404,Karan Das,male,36,Operations,Manager,Chandigarh,Master's,21/03/2023,9.0,619700,3,,21.0,Resigned
+EMP1676,Rahul Iyer,Female,35,sales ,Analyst,Chandigarh,Bachelor's,2023-09-20,13.0,834500,2,26.0,2.0,Active
+EMP1892,Gurpreet Gupta,Male,38,Finance,Analyst,Pune,PhD,27/08/2016,7.0,833100,3,58.0,3.0,Active
+EMP1162,Isha Gupta,Male,28,SALES,Associate,Bangalore,Bachelor's,2020-05-12,5.0,"642,400",2,54.0,17.0,Terminated
+EMP1114,Amit Kumar,Female,35,HR,Analyst,new delhi,Bachelor's,2020-07-08,14.0,602000,5,43.0,9.0,Active
+EMP1150,Meera Yadav,male,49,Marketing,Associate,new delhi,Master's,2015-01-16,3.0,632900,4,74.0,2.0,Active
+EMP1644,Ananya Malhotra,male,58,Engineering,Associate,Delhi,Bachelor's,2019-09-22,22.0,"1,494,100",4,74.0,23.0,Active
+EMP1452,Neha Agarwal,Male,39,Marketing,Associate,Pune,Bachelor's,2022-08-03,18.0,"₹1,038,500",,72.0,20.0,Active
+EMP1794,Tanvi Sharma,Male,55,Operations,Analyst,Hyderabad,Master's,2016-05-26,13.0,716800,4,,18.0,Active
+EMP1368,Gurpreet Patel,Male,38,Sales,Associate,Hyderabad,Bachelor's,02/06/2023,17.0,959500,4,63.0,13.0,Active
+EMP1543,  Nikhil Das  ,Male,51,Engineering,Associate,Hyderabad,Bachelor's,20 Aug 2023,6.0,1051400,3,7.0,,Active
+EMP1477,Jaspreet Malhotra,Male,42,ENGINEERING,Manager,Chennai,Bachelor's,2024-01-04,21.0,"1,105,200",2,7.0,16.0,Resigned
+EMP1980,Tanvi Das,Female,39,Finance,Associate,Jalandhar,High School,2021-05-15,10.0,941200,3,14.0,8.0,Terminated
+EMP1532,Manpreet Reddy,Female,24,Marketing,Analyst,Bangalore,High School,22 Apr 2024,3.0,628400,3,66.0,15.0,Active
+EMP1625,Rohan Nair,Female,50,Sales,Analyst,Bangalore,High School,2021-09-10,28.0,1082400,5,56.0,0.0,Terminated
+EMP1512,Nikhil Verma,F,26,Engineering,Lead,new delhi,Bachelor's,2017-03-20,5.0,"1,083,000",1,46.0,13.0,Resigned
+EMP1807,Vivaan Kumar,Male,27,Marketing,Senior Analyst,Bengaluru,Bachelor's,2022-11-12,6.0,642200,4,,20.0,Resigned
+EMP1072,Isha Joshi,Male,31,Engineering,Manager,Pune,Bachelor's,2019-06-20,10.0,"1,140,000",4,49.0,19.0,Resigned
+EMP1258,Sahil Verma,Male,43,HR,Analyst,Chennai,High School,2021-04-30,1.0,463500,3,30.0,24.0,Active
+EMP1624,Arjun Das,Female,53,Finance,Senior Analyst,Mumbai,Bachelor's,2021-05-07,1.0,649800,3,,8.0,Resigned
+EMP1925,Aditya Mehta,Male,43,finance ,Analyst,Bangalore,Master's,2019-11-27,21.0,1126100,2,55.0,16.0,Active
+EMP1135,Saanvi Sharma,,22,Finance,Senior Analyst,Pune,High School,2016-07-16,1.0,747700,3,50.0,10.0,Active
+EMP1616,Isha Agarwal,Female,23,Engineering,Analyst,Chandigarh,Master's,2018-08-15,2.0,852900,3,23.0,15.0,Active
+EMP1968,Karan Chopra,Female,44,Finance,Analyst,Bengaluru,Bachelor's,2021-02-26,0.0,803500,4,48.0,9.0,Active
+EMP1733,Simran Reddy,M,57,Sales,Analyst,Hyderabad,Bachelor's,2023-02-22,12.0,"875,000",3,1.0,2.0,Resigned
+EMP1592,Priya Patel,Female,,Marketing,Manager,Mumbai,Bachelor's,05 Jul 2021,9.0,640200,,4.0,21.0,Active
+EMP1869,Aarav Gupta,Male,49,HR,Analyst,Chennai,Bachelor's,21 Aug 2017,17.0,721200,,,19.0,Active
+EMP1501,Amit Joshi,Male,46,Marketing,Analyst,Bangalore,Master's,13/05/2015,24.0,958200,5,68.0,9.0,Active
+EMP1538,Gurpreet Kumar,Female,42,HR,Associate,Delhi,Master's,18/03/2023,5.0,482500,,75.0,20.0,Active
+EMP1716,Ishaan Chopra,Male,35,Sales,Senior Analyst,Pune,Bachelor's,2019-05-26,3.0,663200,4,59.0,10.0,Terminated
+EMP1581,Tanvi Kaur,Male,51,Operations,Senior Analyst,Delhi,Bachelor's,,21.0,822700,4,57.0,,Active
+EMP1343,PRIYA CHOPRA,Female,45,Engineering,Associate,Pune,Bachelor's,2023-07-25,12.0,1242600,3,13.0,17.0,Active
+EMP1740,  Diya Sharma  ,Male,30,Engineering,Associate,Delhi,Bachelor's,25/12/2020,9.0,"1,257,200",3,68.0,8.0,Active
+EMP1682,AMIT SHARMA,Male,30,Engineering,Analyst,,High School,03/04/2024,9.0,"1,190,800",4,32.0,,Active
+EMP1293,Harpreet Verma,Female,,Engineering,Analyst,Delhi,PhD,2020-09-20,11.0,"₹1,344,600",3,5.0,6.0,Active
+EMP1364,  Rahul Bansal  ,Female,28,Marketing,Analyst,Jalandhar,Master's,2023-07-05,7.0,N/A,3,,22.0,Active
+EMP1108,Aditya Verma,Male,56,Sales,Associate,Pune,Bachelor's,2017-04-04,7.0,636600,2,50.0,19.0,Active
+EMP1659,Neha Reddy,Male,40,  Engineering,Associate,Jalandhar,Bachelor's,2022-10-21,7.0,"₹999,900",2,14.0,11.0,Active
+EMP1014,Amit Nair,Female,40,sales ,Associate,Chandigarh,Bachelor's,2019-09-12,19.0,"₹872,700",,53.0,5.0,Active
+EMP1086,JASPREET AGARWAL,Female,,Sales,Associate,Pune,Bachelor's,2019-04-15,7.0,769100,1,20.0,22.0,Active
+EMP1370,Nikhil Mishra,Male,59,Sales,Manager,Jalandhar,Bachelor's,2023-03-15,,750600,4,55.0,2.0,Active
+EMP1165,Amit Reddy,female,37,  Engineering,Senior Analyst,Pune,Bachelor's,2018-03-13,,1237600,4,12.0,1.0,Active
+EMP1963,Meera Singh,Male,36,Finance,Associate,Pune,Master's,2020-04-25,13.0,966800,5,71.0,4.0,Active
+EMP1335,Yash Malhotra,Female,30,Marketing,Analyst,Hyderabad,Master's,2023-10-16,9.0,"₹715,700",2,29.0,24.0,Active
+EMP1059,Rohan Singh,Male,32,hr ,Associate,Jalandhar,Master's,28/12/2022,5.0,490200,3,13.0,14.0,Resigned
+EMP1354,Rahul Jain,Male,59,SALES,Analyst,Chennai,High School,2024-09-25,17.0,"825,400",2,44.0,5.0,Active
+EMP1424,Nikhil Malhotra,Male,45,I.T. Support,Associate,Delhi,Bachelor's,27/02/2018,10.0,589000,3,58.0,18.0,Active
+EMP1292,Priya Iyer,Male,31,,Analyst,Delhi,Bachelor's,2022-08-03,10.0,"₹956,800",4,37.0,23.0,Active
+EMP1041,Diya Yadav,Female,,Operations,Lead,Mumbai,High School,2019-05-17,12.0,"771,300",3,4.0,4.0,Active
+EMP1329,Aditya Mehta,Male,56,Sales,Associate,Pune,Master's,25/01/2017,26.0,"1,202,100",4,11.0,9.0,Terminated
+EMP1614,Diya Mehta,Male,50,  Engineering,Senior Analyst,Mumbai,Bachelor's,2022-08-11,13.0,"₹1,403,900",,55.0,10.0,Active
+EMP1429,Harpreet Yadav,Male,33,Operations,Manager,Chennai,Bachelor's,10 Jan 2016,7.0,594500,5,21.0,5.0,Active
+EMP1079,SNEHA MISHRA,Male,,HR,Associate,Chandigarh,High School,2015-01-04,12.0,579600,5,21.0,20.0,Active
+EMP1028,Amit Kumar,Female,30,Finance,Senior Analyst,Hyderabad,,2018-07-08,9.0,816400,3,38.0,5.0,Active
+EMP1254,Saanvi Gupta,Male,30,IT-Support,Associate,Chandigarh,Master's,2021-02-02,9.0,"₹724,300",3,42.0,19.0,Active
+EMP1818,Diya Malhotra,Male,45,Sales,Senior Analyst,Chandigarh,Bachelor's,2022-07-23,3.0,643000,3,12.0,17.0,Active
+EMP1458,Amit Mishra,Male,,Engineering,Associate,Hyderabad,Bachelor's,2018-01-24,14.0,1155200,3,29.0,10.0,Active
+EMP1383,Vikram Jain,Male,56,HR,Analyst,Pune,Bachelor's,16/01/2016,4.0,542400,4,33.0,21.0,Active
+EMP1313,Meera Reddy,Male,30,Engineering,Senior Analyst,Jalandhar,,2023-12-27,9.0,1102500,2,63.0,21.0,Terminated
+EMP1084,Meera Sharma,Male,34,Marketing,Senior Analyst,Pune,Master's,2015-02-23,13.0,"722,800",3,16.0,14.0,Resigned
+EMP1574,Harpreet Joshi,Female,58,Finance,Analyst,Jalandhar,PhD,2024-07-28,6.0,775300,4,73.0,9.0,Active
+EMP1136,Diya Das,Female,44,Engineering,Manager,Chandigarh,Bachelor's,2022-04-04,0.0,N/A,2,10.0,21.0,Active
+EMP1111,  Gurpreet Gupta  ,Female,50,Finance,Associate,Chandigarh,Bachelor's,2023-08-31,1.0,728600,3,73.0,14.0,Active
+EMP1194,Sahil Kumar,F,50,Finance,Senior Analyst,,Bachelor's,2015-05-03,1.0,869500,3,41.0,20.0,Active
+EMP1178,Diya Joshi,Female,30,Engineering,Associate,Pune,High School,11/04/2024,1.0,936400,1,25.0,5.0,Active
+EMP1967,Diya Kumar,male,31,Engineering,Associate,Mumbai,,2018-04-26,10.0,1136600,2,77.0,13.0,Active
+EMP1496,Ishaan Nair,Female,25,Finance,Senior Analyst,Jalandhar,Bachelor's,2019-01-16,4.0,776400,4,0.0,,Resigned
+EMP1129,Ishaan Chopra,Male,52,  HR,Lead,Delhi,Bachelor's,2024-03-11,9.0,502100,4,23.0,23.0,Resigned
+EMP1337,  Vikram Agarwal  ,Female,23,sales ,Manager,Chennai,High School,23/06/2021,2.0,646800,4,50.0,5.0,Active
+EMP1608,Sneha Agarwal,Female,45,Marketing,Associate,Pune,Bachelor's,2021-01-24,10.0,679200,3,8.0,19.0,Resigned
+EMP1124,Jaspreet Sharma,Female,38,SALES,Associate,Chandigarh,Bachelor's,2021-03-13,8.0,834400,1,9.0,,Active
+EMP1195,Manpreet Kumar,Female,28,Operations,Analyst,Chennai,Master's,,7.0,642700,3,56.0,13.0,Active
+EMP1226,Rahul Sharma,Female,43,Marketing,Senior Analyst,Chennai,Master's,2024-02-12,6.0,"665,200",1,30.0,4.0,Terminated
+EMP1689,Sneha Kaur,Female,28,Finance,Analyst,Bengaluru,Bachelor's,2019-07-23,7.0,702000,4,8.0,20.0,Active
+EMP1268,Neha Singh,Male,27,Marketing,Lead,Mumbai,Bachelor's,2023-06-14,6.0,789300,4,28.0,20.0,Active
+EMP1152,Amit Singh,,29,Operations,Analyst,Hyderabad,Bachelor's,2016-01-22,8.0,575700,4,42.0,18.0,Terminated
+EMP1584,Isha Iyer,Male,50,HR,Manager,Mumbai,Master's,2018-05-04,25.0,N/A,4,68.0,2.0,Active
+EMP1103,Manpreet Das,Male,38,I.T. Support,Senior Analyst,Pune,Master's,2015-08-20,16.0,"671,000",2,53.0,18.0,Terminated
+EMP1593,Diya Chopra,Male,43,Engineering,Associate,Hyderabad,Bachelor's,13/02/2020,22.0,1247300,4,-10.0,16.0,Active
+EMP1932,Tanvi Nair,Male,48,Finance,Analyst,Chennai,Master's,2015-09-27,10.0,911500,4,54.0,0.0,Active
+EMP1718,Priya Bansal,Female,47,HR,Lead,Pune,Bachelor's,23 Mar 2024,25.0,694700,3,3.0,0.0,Active
+EMP1227,  Pooja Chopra  ,Female,36,HR,Associate,Chennai,Bachelor's,04/06/2021,15.0,597300,3,33.0,18.0,Active
+EMP1965,  Aditya Jain  ,Female,54,Finance,Associate,Bengaluru,Master's,2023-02-26,26.0,"1,313,000",,74.0,20.0,Active
+EMP1301,  Manpreet Singh  ,M,32,Operations,Analyst,Mumbai,Bachelor's,16/09/2023,11.0,"₹670,400",4,65.0,12.0,Active
+EMP1275,NIKHIL REDDY,M,57,HR,Manager,Chandigarh,High School,2022-01-05,5.0,409000,3,75.0,1.0,Active
+EMP1126,ISHAAN PATEL,Male,53,Sales,Analyst,Hyderabad,Master's,2017-08-24,27.0,995800,4,4.0,15.0,Active
+EMP1405,Vivaan Joshi,Female,35,ENGINEERING,Manager,Delhi,,2015-08-16,14.0,1399300,4,44.0,6.0,Active
+EMP1683,Arjun Jain,Female,43,Finance,Analyst,Delhi,Master's,2018-04-13,22.0,"1,138,200",,21.0,14.0,Terminated
+EMP1971,,M,57,marketing ,Associate,Bangalore,High School,2018-08-11,26.0,1008800,4,16.0,20.0,Active
+EMP1036,Neha Singh,female,52,I.T. Support,Senior Analyst,Jalandhar,Master's,2019-05-13,15.0,740400,2,72.0,7.0,Active
+EMP1139,Vivaan Verma,Male,40,Operations,Analyst,Mumbai,Bachelor's,2023-09-01,4.0,593600,3,78.0,24.0,Active
+EMP1303,,Female,32,Sales,Lead,Chennai,Bachelor's,2019-05-21,11.0,794200,3,-10.0,13.0,Active
+EMP1267,POOJA KUMAR,Female,48,sales ,Senior Analyst,new delhi,Bachelor's,2015-09-14,7.0,792400,3,46.0,,Terminated
+EMP1533,Riya Malhotra,Male,59,HR,Associate,Hyderabad,Bachelor's,2018-07-14,2.0,476500,2,58.0,23.0,Resigned
+EMP1545,Sneha Nair,M,45,Sales,Analyst,Chandigarh,PhD,2017-05-24,17.0,877900,5,7.0,24.0,Active
+EMP1212,Priya Kumar,Female,35,Operations,Senior Analyst,Jalandhar,Master's,2015-08-29,7.0,593000,3,55.0,19.0,Active
+EMP1468,Diya Singh,Male,41,Finance,Analyst,Pune,,24 May 2022,13.0,1029300,3,5.0,22.0,Resigned
+EMP1198,VIVAAN KUMAR,Female,59,Engineering,Associate,Chennai,Bachelor's,11 Dec 2019,11.0,1192900,4,32.0,5.0,Active
+EMP1672,Ishaan Das,F,44,Sales,Associate,Bangalore,Master's,2023-12-17,7.0,763000,4,20.0,7.0,Active
+EMP1527,Aditya Das,Female,25,IT-Support,Associate,Chandigarh,Bachelor's,2024-03-08,4.0,473000,3,22.0,23.0,Resigned
+EMP1675,Vivaan Reddy,Female,38,Sales,Manager,Delhi,High School,2020-01-20,10.0,670000,1,57.0,2.0,Terminated
+EMP1865,Jaspreet Iyer,Male,51,Engineering,Analyst,Bengaluru,PhD,18/01/2018,3.0,1016300,2,5.0,22.0,Active
+EMP1241,Rohan Mishra,Female,29,hr ,Analyst,Jalandhar,Bachelor's,2019-05-14,1.0,498700,3,25.0,9.0,Active
+EMP1342,Ishaan Yadav,Female,25,Marketing,Associate,Mumbai,Bachelor's,2020-09-28,4.0,481800,4,20.0,17.0,Active
+EMP1549,Vivaan Nair,Male,46,Engineering,Manager,Mumbai,PhD,2017-03-15,1.0,"₹912,800",3,54.0,6.0,Active
+EMP1386,Aarav Agarwal,Female,51,IT Support,Analyst,Chennai,Bachelor's,08 May 2020,,646200,,76.0,,Active
+EMP1939,Gurpreet Singh,Male,41,HR,Associate,Mumbai,Bachelor's,17/11/2022,20.0,717100,5,3.0,9.0,Active
+EMP1206,  Saanvi Singh  ,Male,59,Marketing,Associate,Hyderabad,High School,2019-06-15,8.0,721800,2,33.0,0.0,Active
+EMP1295,Nikhil Iyer,Female,,HR,Lead,Pune,,2015-10-20,9.0,632500,3,30.0,5.0,Active
+EMP1695,  Arjun Kaur  ,Male,46,Engineering,Analyst,Jalandhar,PhD,2017-03-01,21.0,"₹1,345,000",5,22.0,,Active
+EMP1929,Sneha Agarwal,Female,50,Marketing,Manager,Mumbai,,04 Nov 2021,16.0,837600,5,12.0,16.0,Resigned
+EMP1073,VIVAAN GUPTA,Male,51,Operations,Senior Analyst,Bangalore,Bachelor's,2017-12-08,27.0,"₹814,700",4,40.0,10.0,Active
+EMP1813,Pooja Chopra,Female,38,HR,Associate,Bengaluru,Master's,2021-04-06,17.0,660100,,49.0,4.0,Active
+EMP1104,Rohan Mishra,Female,48,finance ,Senior Analyst,Mumbai,Master's,2018-04-05,,743200,4,53.0,23.0,Active
+EMP1754,Tanvi Bansal,Female,23,Operations,Analyst,Pune,,02 May 2019,2.0,488700,3,,4.0,Resigned
+EMP1776,Sneha Malhotra,Female,42,Marketing,Senior Analyst,Chandigarh,Bachelor's,2022-04-23,21.0,921100,3,21.0,14.0,Resigned
+EMP1274,Sneha Bansal,Male,31,Operations,Senior Analyst,Bengaluru,High School,24 Jan 2016,10.0,628400,3,,2.0,Active
+EMP1016,Aditya Chopra,Male,42,Engineering,Lead,Hyderabad,Bachelor's,2023-08-04,11.0,1186100,4,59.0,10.0,Resigned
+EMP1439,Amit Malhotra,Male,53,Operations,Analyst,Pune,Bachelor's,2015-12-28,13.0,740100,3,35.0,20.0,active
+EMP1091,  Rahul Bansal  ,Male,36,OPERATIONS,Manager,Bangalore,Bachelor's,2017-11-10,11.0,686100,4,24.0,5.0,Active
+EMP1088,  GURPREET KUMAR  ,Male,30,Marketing,Analyst,Chandigarh,Master's,,9.0,683900,4,38.0,10.0,Active
+EMP1450,  Aarav Sharma  ,Female,40,Marketing,Senior Analyst,Chennai,Bachelor's,20/08/2022,19.0,854300,9,76.0,10.0,Active
+EMP1717,  Arjun Singh  ,Female,31,  IT Support,Manager,Hyderabad,,2020-06-19,10.0,668900,4,67.0,22.0,Terminated
+EMP1102,,Male,22,Operations,Lead,new delhi,PhD,2024-07-31,1.0,525900,3,45.0,9.0,Active
+EMP1238,  Tanvi Sharma  ,Male,55,Sales,Analyst,Chennai,Bachelor's,2024-08-28,13.0,"₹864,900",,75.0,8.0,Active
+EMP1789,Ananya Malhotra,Female,34,Sales,Senior Analyst,Bangalore,Master's,10 Apr 2015,13.0,717200,2,30.0,1.0,Active
+EMP1246,Manpreet Malhotra,Female,51,Engineering,Analyst,Hyderabad,Bachelor's,2016-08-13,5.0,1054300,4,54.0,22.0,Active
+EMP1780,Saanvi Mehta,Male,24,Engineering,Associate,Chennai,PhD,2016-02-28,3.0,910500,4,6.0,2.0,Resigned
+EMP1157,Rohan Bansal,Female,59,Engineering,Associate,Mumbai,Bachelor's,21/05/2023,2.0,844600,5,1.0,24.0,Active
+EMP1479,Isha Nair,Male,51,IT Support,Analyst,Pune,Master's,2018-10-02,16.0,773000,4,35.0,9.0,Active
+EMP1645,Rohan Joshi,Male,42,Operations,Senior Analyst,Chennai,Master's,08 Feb 2022,21.0,823400,4,25.0,1.0,Active
+EMP1345,Isha Mishra,Male,50,HR,Senior Analyst,Jalandhar,Bachelor's,2018-07-26,11.0,688000,2,74.0,14.0,Active
+EMP1897,Rahul Gupta,Female,22,Engineering,Analyst,Chennai,Bachelor's,2018-08-19,1.0,919400,3,22.0,2.0,Resigned
+EMP1018,Tanvi Yadav,Female,44,Finance,Analyst,Mumbai,Master's,2016-07-26,2.0,764900,3,2.0,3.0,Active
+EMP1771,Aditya Chopra,Male,34,Operations,Lead,Jalandhar,,2015-06-01,13.0,696100,,28.0,9.0,Active
+EMP1121,Aditya Malhotra,female,59,HR,Analyst,Jalandhar,Master's,28/02/2024,19.0,604400,3,73.0,16.0,Active
+EMP1913,ANANYA DAS,Male,42,Marketing,Analyst,Mumbai,Bachelor's,,14.0,744300,3,28.0,23.0,Terminated
+EMP1770,  Rahul Gupta  ,Female,38,Engineering,Lead,Chennai,PhD,01 Oct 2018,5.0,1118100,,52.0,8.0,Active
+EMP1274,Sneha Bansal,Male,31,Operations,Senior Analyst,Bengaluru,High School,24 Jan 2016,10.0,628400,3,,2.0,Active
+EMP1433,Nikhil Yadav,Male,34,Engineering,Associate,Pune,Bachelor's,,13.0,"1,241,800",4,43.0,21.0,Terminated
+EMP1979,Simran Kumar,Male,27,Operations,Senior Analyst,Chennai,PhD,2019-10-06,6.0,522600,5,68.0,17.0,Active
+EMP1311,Diya Nair,Male,37,HR,Lead,Delhi,Master's,31 Dec 2016,2.0,473800,3,60.0,24.0,Terminated
+EMP1828,Tanvi Joshi,Female,47,Operations,Lead,Pune,Bachelor's,2021-03-03,15.0,716300,3,73.0,7.0,Active
+EMP1912,Jaspreet Iyer,Male,29,Finance,Manager,Pune,Bachelor's,2022-11-24,8.0,"928,500",2,30.0,7.0,Active
+EMP1546,Tanvi Reddy,Female,37,IT Support,Analyst,Pune,Bachelor's,03 Sep 2024,16.0,690700,3,54.0,17.0,Active
+EMP1181,Kavya Joshi,Male,29,I.T. Support,Associate,Delhi,High School,2019-03-17,1.0,567100,5,29.0,8.0,Active
+EMP1184,Aarav Mishra,Female,45,Finance,Associate,Chennai,PhD,2017-09-22,1.0,"677,600",3,73.0,2.0,Active
+EMP1406,Harpreet Mehta,Male,35,Finance,Analyst,Delhi,Master's,2024-06-15,14.0,"1,040,000",4,73.0,17.0,Active
+EMP1719,Arjun Das,Male,31,Finance,Analyst,Bengaluru,Bachelor's,2017-06-27,10.0,889200,2,59.0,4.0,Active
+EMP1606,Neha Joshi,Female,34,Finance,Associate,Bangalore,Bachelor's,2022-04-03,13.0,974000,4,55.0,14.0,Active
+EMP1692,Karan Gupta,Female,29,Operations,Associate,Jalandhar,Bachelor's,2021-12-09,8.0,613600,3,9.0,7.0,Active
+EMP1520,Gurpreet Joshi,Male,53,Engineering,Analyst,Chennai,Master's,2021-09-19,2.0,980600,5,,12.0,Active
+EMP1380,Ishaan Chopra,M,,Operations,Associate,Mumbai,Bachelor's,2017-06-25,1.0,99000000,2,3.0,4.0,Active
+EMP1410,Aarav Bansal,,24,  Marketing,Senior Analyst,Jalandhar,Bachelor's,2015-11-18,3.0,571300,4,61.0,24.0,Active
+EMP1634,Yash Sharma,Male,58,FINANCE,Analyst,Chandigarh,Master's,2019-02-16,10.0,873200,3,27.0,2.0,Active
+EMP1369,Manpreet Joshi,Male,26,Finance,Analyst,Jalandhar,Master's,2019-02-23,5.0,850600,3,1.0,9.0,Active
+EMP1883,Sneha Jain,Male,39,  Engineering,Analyst,Bangalore,Bachelor's,09/11/2020,18.0,1362400,2,29.0,7.0,Resigned
+EMP1910,Arjun Mishra,Male,30,Marketing,Analyst,Mumbai,,29 Jan 2017,,"655,700",4,65.0,12.0,Active
+EMP1839,Riya Kaur,Female,58,  HR,Associate,Chennai,,20 Nov 2017,,"₹766,100",5,34.0,2.0,Active
+EMP1078,Ananya Chopra,Male,29,Engineering,Senior Analyst,Delhi,Bachelor's,2022-04-29,8.0,1380200,5,16.0,5.0,Active
+EMP1573,Sneha Mishra,Male,34,Operations,Analyst,Jalandhar,Bachelor's,01/09/2023,13.0,720400,3,55.0,10.0,Active
+EMP1691,,Female,45,sales ,Senior Analyst,Jalandhar,Master's,07/10/2023,19.0,884900,3,22.0,12.0,Active
+EMP1637,Manpreet Agarwal,Female,40,Engineering,Associate,Bengaluru,High School,2018-06-16,14.0,"₹1,481,500",3,77.0,7.0,Active
+EMP1607,Aditya Singh,Male,48,Engineering,Associate,Bangalore,Bachelor's,2020-07-24,4.0,1030800,3,38.0,11.0,Active
+EMP1866,Harpreet Joshi,Male,41,Sales,Analyst,Delhi,Bachelor's,2020-11-20,17.0,854900,9,63.0,11.0,Active
+EMP1068,Vikram Sharma,Male,27,Engineering,Senior Analyst,Chandigarh,,2019-01-28,6.0,"₹1,029,500",4,20.0,11.0,Active
+EMP1961,Nikhil Nair,Male,54,IT-Support,Associate,Hyderabad,Bachelor's,2019-12-09,22.0,647200,3,31.0,0.0,Active
+EMP1446,Sneha Das,Female,34,HR,Senior Analyst,Hyderabad,Bachelor's,2021-08-17,1.0,432400,4,,2.0,Active
+EMP1416,NEHA SINGH,Female,45,Engineering,Senior Analyst,Chennai,Master's,2022-08-27,24.0,1482300,3,45.0,21.0,Active
+EMP1810,Rohan Sharma,Female,30,HR,Analyst,Jalandhar,Bachelor's,2017-08-22,3.0,521000,3,28.0,24.0,Active
+EMP1561,Saanvi Gupta,Male,28,Marketing,Analyst,Delhi,Bachelor's,2024-10-23,7.0,-50000,1,61.0,11.0,Resigned
+EMP1067,Jaspreet Patel,Female,48,IT-Support,Associate,Chennai,High School,2018-06-02,0.0,495900,3,3.0,7.0,Active
+EMP1536,Manpreet Kaur,Male,23,Operations,Associate,,Master's,2021-05-06,2.0,511300,2,20.0,16.0,Resigned
+EMP1077,Neha Bansal,Male,52,Engineering,Senior Analyst,Hyderabad,High School,2018-08-22,6.0,1013700,4,10.0,2.0,Active
+EMP1105,Rohan Agarwal,male,33,Marketing,Senior Analyst,Chennai,,14/06/2018,12.0,744000,2,23.0,22.0,Active
+EMP1885,Meera Reddy,Male,37,Engineering,Associate,Bengaluru,Master's,15/06/2016,16.0,1295400,4,55.0,8.0,Active
+EMP1852,Riya Joshi,Male,25,Operations,Analyst,Chennai,Master's,2019-12-07,4.0,514900,5,22.0,13.0,Active
+EMP1638,,Male,25,Operations,Manager,Chandigarh,Bachelor's,2018-02-05,4.0,517900,4,54.0,19.0,Active
+EMP1559,Gurpreet Jain,Female,39,HR,Analyst,Pune,High School,2015-11-12,1.0,483500,,56.0,8.0,Resigned
+EMP1830,  Vikram Malhotra  ,Female,56,Engineering,Analyst,,,2020-07-01,27.0,1515600,3,62.0,7.0,Active
+EMP1690,Isha Mehta,Female,37,IT-Support,Associate,Bangalore,Master's,15 Jan 2016,16.0,702000,3,,5.0,Active
+EMP1948,Pooja Joshi,Female,58,I.T. Support,Manager,Jalandhar,Bachelor's,2016-10-05,17.0,772000,3,19.0,,Active
+EMP1119,Arjun Malhotra,Female,54,ENGINEERING,Associate,Bengaluru,Bachelor's,21/06/2016,26.0,1685800,,71.0,22.0,Active
+EMP1950,Amit Kaur,Male,36,Engineering,Analyst,Delhi,,15/09/2021,0.0,919200,3,54.0,9.0,Resigned
+EMP1735,Sahil Bansal,Male,29,Sales,Lead,Chennai,Master's,2022-01-19,6.0,696800,4,14.0,18.0,Active
+EMP1849,Meera Das,Male,30,Sales,Associate,Chennai,Bachelor's,2020-07-14,2.0,577800,2,67.0,8.0,Active
+EMP1490,Pooja Agarwal,Male,26,IT Support,Analyst,Hyderabad,High School,2019-12-30,5.0,542400,2,55.0,8.0,Resigned
+EMP1639,Aarav Joshi,female,45,Engineering,Analyst,Hyderabad,Master's,2019-01-16,18.0,"1,449,100",2,36.0,10.0,Active
+EMP1921,Nikhil Yadav,Female,45,HR,Manager,Hyderabad,Bachelor's,21/02/2015,6.0,"496,900",,11.0,22.0,Active
+EMP1605,VIKRAM MISHRA,Female,27,engineering ,Associate,Jalandhar,Bachelor's,2022-06-29,6.0,"998,400",1,28.0,5.0,Active
+EMP1363,Gurpreet Verma,Male,53,Operations,Analyst,Mumbai,Master's,2018-09-04,15.0,780400,3,53.0,18.0,Active
+EMP1069,,Male,24,Sales,Analyst,Delhi,Bachelor's,11/04/2023,3.0,661600,5,26.0,0.0,Active
+EMP1548,Tanvi Mishra,male,33,Engineering,Associate,Delhi,,2018-03-04,2.0,"₹919,700",3,24.0,22.0,Terminated
+EMP1808,Jaspreet Kaur,Female,41,Engineering,Lead,Chandigarh,Bachelor's,15 Feb 2023,4.0,1024700,2,40.0,17.0,Active
+EMP1160,Arjun Singh,Female,26,Sales,Lead,new delhi,Master's,2019-08-13,2.0,702500,3,11.0,15.0,Active
+EMP1011,Ishaan Iyer,Male,41,Engineering,Manager,Mumbai,Bachelor's,2018-07-29,14.0,1313700,2,58.0,17.0,Active
+EMP1144,Amit Jain,Male,51,Engineering,Manager,Chennai,Bachelor's,02 Oct 2021,12.0,1110400,4,48.0,24.0,Active
+EMP1517,Vivaan Agarwal,Female,56,Engineering,Associate,Jalandhar,Bachelor's,2017-05-12,14.0,"₹1,140,900",1,27.0,18.0,Active
+EMP1427,Saanvi Yadav,Male,55,Marketing,Manager,Delhi,Bachelor's,2021-10-05,17.0,886400,5,18.0,15.0,Terminated
+EMP1639,Aarav Joshi,female,45,Engineering,Analyst,Hyderabad,Master's,2019-01-16,18.0,"1,449,100",2,36.0,10.0,Active
+EMP1176,SAANVI NAIR,Male,45,Sales,Manager,Mumbai,Bachelor's,2020-08-30,24.0,1065400,3,59.0,14.0,Active
+EMP1440,Aditya Joshi,Male,58,IT-Support,Associate,Hyderabad,,31/03/2022,12.0,624800,4,34.0,23.0,active
+EMP1814,Karan Singh,M,36,HR,Analyst,new delhi,Bachelor's,06 May 2016,3.0,610000,,76.0,7.0,Active
+EMP1521,Priya Reddy,M,34,Finance,Manager,Jalandhar,Master's,16/10/2015,13.0,858700,5,28.0,9.0,Terminated
+EMP1951,Gurpreet Gupta,Female,30,Operations,Lead,,Bachelor's,2017-03-06,1.0,481400,,71.0,5.0,Active
+EMP1448,Sneha Verma,Female,45,Finance,Analyst,Bengaluru,Master's,2024-10-29,16.0,935000,4,63.0,5.0,Active
+EMP1688,Yash Mishra,Female,58,Engineering,Senior Analyst,Chennai,Master's,2016-06-25,12.0,1207500,2,54.0,13.0,Active
+EMP1231,Manpreet Nair,Male,30,Marketing,Associate,Bangalore,Master's,27 Mar 2017,9.0,540400,3,64.0,23.0,Active
+EMP1210,Riya Bansal,female,58,I.T. Support,Analyst,Pune,Master's,2019-03-28,26.0,739200,2,1.0,12.0,Active
+EMP1640,Manpreet Agarwal,M,49,Marketing,Associate,Chennai,Master's,2019-12-23,28.0,1082500,3,56.0,24.0,Active
+EMP1143,Diya Chopra,Female,43,Operations,Associate,Pune,High School,2015-03-09,1.0,514600,3,75.0,13.0,Active
+EMP1753,Riya Jain,Female,32,  Engineering,Senior Analyst,Pune,Master's,2020-12-26,8.0,"₹1,053,200",4,51.0,18.0,Active
+EMP1519,Neha Yadav,Female,57,Engineering,Senior Analyst,Bangalore,Bachelor's,2015-07-11,7.0,925400,3,45.0,14.0,Resigned
+EMP1348,Gurpreet Chopra,Male,26,Engineering,Senior Analyst,Pune,Bachelor's,2017-04-03,5.0,N/A,,27.0,4.0,Active
+EMP1298,  Pooja Mishra  ,Male,42,HR,Analyst,Delhi,,2017-10-05,21.0,777700,3,77.0,22.0,Active
+EMP1822,  Ananya Mehta  ,M,42,  HR,Analyst,Pune,Master's,2020-08-04,11.0,606200,,12.0,3.0,Active
+EMP1766,RIYA KUMAR,Male,,Sales,Analyst,Mumbai,Bachelor's,2022-01-08,12.0,"₹809,300",3,58.0,20.0,Active
+EMP1428,Rohan Verma,Female,51,Marketing,Lead,Chennai,Master's,2021-04-25,27.0,"897,100",3,,5.0,Active
+EMP1612,PRIYA DAS,Male,45,Sales,Senior Analyst,Hyderabad,Master's,2023-08-30,,"629,600",4,41.0,11.0,Active
+EMP1133,Neha Patel,Male,25,IT-Support,Associate,Bangalore,Bachelor's,2021-07-12,4.0,528600,3,2.0,3.0,Active
+EMP1433,Nikhil Yadav,Male,34,Engineering,Associate,Pune,Bachelor's,,13.0,"1,241,800",4,43.0,21.0,Terminated
+EMP1008,Sneha Singh,Female,45,Engineering,Associate,Bangalore,Master's,12 May 2018,15.0,1129300,3,78.0,20.0,Resigned
+EMP1156,ANANYA MEHTA,Male,51,Engineering,Associate,Delhi,Master's,11/04/2017,26.0,1589200,3,57.0,12.0,Active
+EMP1539,Priya Yadav,Male,53,Sales,Analyst,Chandigarh,Master's,10/05/2022,0.0,604300,5,55.0,8.0,Active
+EMP1506,Rohan Patel,Male,53,I.T. Support,Analyst,Hyderabad,Master's,2018-04-14,9.0,631200,4,47.0,15.0,Active
+EMP1436,Ananya Singh,Female,33,Finance,Analyst,Mumbai,Bachelor's,2016-04-11,11.0,1031100,5,,3.0,Active
+EMP1266,Diya Mehta,Female,50,OPERATIONS,Associate,,Master's,26 Jun 2016,8.0,649700,4,50.0,,Active
+EMP1826,  Vivaan Chopra  ,Male,34,Sales,Associate,Mumbai,Master's,2020-06-10,13.0,987700,5,34.0,15.0,Active
+EMP1461,Neha Singh,Male,57,Marketing,Senior Analyst,,,2017-09-18,27.0,1067300,2,52.0,5.0,Active
+EMP1576,Priya Iyer,Male,46,Marketing,Manager,Chennai,Bachelor's,2022-10-01,8.0,690200,3,54.0,1.0,Resigned
+EMP1338,Pooja Verma,,54,Finance,Associate,Bengaluru,Bachelor's,2021-10-30,0.0,N/A,5,50.0,4.0,Active
+EMP1255,Isha Agarwal,Female,29,Finance,Manager,Hyderabad,Bachelor's,2022-07-30,0.0,722600,2,72.0,17.0,Active
+EMP1893,ISHAAN VERMA,Female,29,Finance,Analyst,Hyderabad,Bachelor's,2015-07-25,8.0,835400,4,74.0,10.0,Active
+EMP1928,Karan Chopra,Male,47,Sales,Associate,Bengaluru,Master's,2024-07-21,1.0,609800,3,39.0,5.0,Active
+EMP1665,Neha Agarwal,Female,39,Operations,Analyst,Delhi,Master's,2018-04-13,,698800,3,7.0,2.0,Active
+EMP1560,Aarav Verma,female,24,Finance,Senior Analyst,Jalandhar,Bachelor's,2018-10-10,3.0,"₹720,500",2,6.0,13.0,Resigned
+EMP1208,Isha Singh,Male,37,Engineering,Associate,Bangalore,Bachelor's,,16.0,"₹1,137,200",4,34.0,5.0,Active
+EMP1287,Aarav Reddy,Female,29,Operations,Analyst,Hyderabad,Master's,2018-09-14,8.0,522400,4,56.0,8.0,Active
+EMP1001,Simran Nair,Male,47,Sales,Analyst,Pune,Bachelor's,2016-09-08,13.0,844700,3,40.0,13.0,Active
+EMP1341,YASH DAS,Male,33,HR,Manager,Jalandhar,Bachelor's,2021-01-23,12.0,"₹657,800",5,79.0,24.0,Active
+EMP1269,AMIT SHARMA,Female,59,Operations,Associate,Bengaluru,Master's,2016-02-12,9.0,"₹611,300",3,9.0,6.0,Active
+EMP1265,Pooja Kumar,Male,46,Engineering,Associate,Hyderabad,Bachelor's,2019-02-23,21.0,"₹1,412,500",4,70.0,20.0,Active
+EMP1906,Harpreet Jain,Female,49,IT-Support,Manager,Jalandhar,Bachelor's,2023-03-16,13.0,"₹646,600",5,2.0,6.0,Active
+EMP1896,Meera Mehta,Female,42,IT-Support,Analyst,Bangalore,Bachelor's,2020-03-27,0.0,460800,3,70.0,7.0,Active
+EMP1095,Harpreet Malhotra,Female,,Sales,Associate,Bangalore,PhD,2021-02-16,2.0,648800,3,4.0,24.0,Active
+EMP1872,Kavya Das,Female,54,HR,Associate,Chandigarh,High School,2015-03-16,3.0,540400,3,11.0,7.0,Active
+EMP1864,Neha Singh,,46,SALES,Lead,Chandigarh,Master's,2023-06-02,9.0,773100,9,62.0,11.0,Active
+EMP1042,Vikram Agarwal,Female,34,  Marketing,Senior Analyst,Jalandhar,PhD,26 Oct 2017,13.0,807700,5,43.0,,Active
+EMP1876,Vikram Reddy,Female,48,Engineering,Associate,Bangalore,Bachelor's,08 Apr 2021,26.0,1486100,2,3.0,10.0,Terminated
+EMP1398,  ISHA JAIN  ,M,22,  Engineering,Senior Analyst,new delhi,Master's,2020-10-30,1.0,"₹928,800",4,19.0,23.0,Active
+EMP1368,Gurpreet Patel,Male,38,Sales,Associate,Hyderabad,Bachelor's,02/06/2023,17.0,959500,4,63.0,13.0,Active
+EMP1628,Kavya Chopra,Female,54,Engineering,Senior Analyst,Bangalore,Master's,2019-11-05,4.0,"₹1,028,000",4,64.0,,Active
+EMP1045,Neha Yadav,Female,55,HR,Lead,new delhi,Bachelor's,2019-03-26,3.0,496700,4,36.0,23.0,Active
+EMP1161,  Vikram Iyer  ,Male,55,Engineering,Lead,Bangalore,Master's,2021-11-18,5.0,1078900,5,20.0,5.0,active
+EMP1727,Pooja Verma,Male,42,  Engineering,Associate,Bengaluru,High School,2022-03-28,3.0,965800,3,39.0,9.0,Active
+EMP1629,Amit Yadav,Male,53,Engineering,Associate,Delhi,PhD,29/02/2020,20.0,1491100,3,44.0,5.0,Active
+EMP1288,  Riya Kaur  ,Female,28,Engineering,Associate,Chennai,Bachelor's,2017-08-21,7.0,1067900,4,58.0,18.0,Active
+EMP1589,Rohan Sharma,Male,56,  Sales,Associate,Chandigarh,Bachelor's,2022-08-10,3.0,628500,3,50.0,17.0,Active
+EMP1975,Riya Malhotra,Male,48,Operations,Associate,Delhi,Bachelor's,2018-09-22,19.0,"₹737,900",3,75.0,1.0,Terminated
+EMP1744,Ananya Kaur,Male,31,Sales,Associate,Hyderabad,Bachelor's,07 Sep 2020,9.0,718500,3,79.0,6.0,Active
+EMP1575,Karan Kaur,Male,48,Finance,Analyst,Mumbai,,2023-01-11,27.0,"1,288,700",3,67.0,22.0,Active
+EMP1850,Rohan Kumar,Male,49,Sales,Analyst,Bangalore,,14/09/2019,27.0,925700,,6.0,7.0,Active
+EMP1315,Manpreet Patel,male,54,Engineering,Associate,Delhi,High School,2022-11-18,1.0,800400,2,62.0,5.0,Active
+EMP1972,Karan Singh,Female,,Engineering,Analyst,Bangalore,Master's,2020-08-16,5.0,1021400,3,,,Active
+EMP1230,GURPREET SINGH,Female,53,Sales,Analyst,Bangalore,Bachelor's,04 Aug 2023,2.0,612800,4,69.0,18.0,Active
+EMP1809,Ananya Das,Male,45,Engineering,Senior Analyst,Hyderabad,Bachelor's,01 Aug 2019,5.0,993300,,76.0,23.0,Active
+EMP1698,Vikram Bansal,Male,33,SALES,Associate,,Master's,2024-06-20,12.0,"752,700",4,3.0,0.0,Active
+EMP1903,Aarav Jain,F,22,IT Support,Analyst,Jalandhar,Bachelor's,2019-06-29,1.0,446900,3,,2.0,Active
+EMP1711,Pooja Bansal,M,59,Engineering,Senior Analyst,Pune,Bachelor's,2023-02-02,14.0,1443600,4,63.0,19.0,Active
+EMP1877,Vikram Patel,Female,31,Sales,Lead,Bangalore,Master's,18 Jun 2021,10.0,735200,5,17.0,23.0,Active
+EMP1076,  Riya Mehta  ,Male,26,I.T. Support,Analyst,Chennai,Master's,2019-09-23,5.0,536300,3,8.0,23.0,Active
+EMP1633,Vivaan Reddy,Female,50,Marketing,Analyst,Jalandhar,Bachelor's,16/12/2017,15.0,814200,3,44.0,22.0,Active
+EMP1101,RAHUL BANSAL,Female,26,Engineering,Associate,Jalandhar,Master's,2017-11-02,5.0,1094500,2,70.0,9.0,Active
+EMP1247,Saanvi Nair,Male,25,  Finance,Manager,Hyderabad,Master's,2021-01-21,4.0,"₹687,300",3,11.0,4.0,Resigned
+EMP1819,Ishaan Mehta,Female,55,I.T. Support,Manager,Mumbai,Bachelor's,26/04/2016,6.0,"488,500",,28.0,17.0,Active
+EMP1824,  Isha Yadav  ,Female,44,IT-Support,Senior Analyst,Pune,Bachelor's,2020-06-14,15.0,674800,4,55.0,8.0,Active
+EMP1476,Vikram Nair,Female,42,Engineering,Manager,Hyderabad,Bachelor's,2015-08-22,2.0,-50000,4,20.0,14.0,Active
+EMP1875,Riya Joshi,Female,44,Engineering,Analyst,,Master's,2018-11-18,9.0,1224800,2,18.0,19.0,Active
+EMP1670,Amit Singh,Female,27,FINANCE,Analyst,Pune,Master's,2017-04-12,6.0,642800,3,35.0,7.0,Active
+EMP1085,Ananya Verma,Female,35,Engineering,Analyst,Mumbai,Master's,2020-11-24,14.0,1408800,3,51.0,21.0,Active
+EMP1469,NEHA KAUR,Male,54,Sales,Lead,Delhi,Master's,15/07/2016,10.0,820200,3,65.0,22.0,Active
+EMP1225,Yash Iyer,F,51,Engineering,Manager,Chandigarh,Bachelor's,2017-10-29,7.0,1185400,3,53.0,23.0,Resigned
+EMP1888,Arjun Kumar,Male,27,Engineering,Lead,Chennai,Bachelor's,17/10/2023,,1024000,1,40.0,23.0,active
+EMP1774,Rahul Sharma,Female,,Operations,Senior Analyst,,Bachelor's,2019-09-20,4.0,523700,4,29.0,7.0,Active
+EMP1331,Vivaan Gupta,Female,54,SALES,Associate,Mumbai,Bachelor's,2021-11-10,19.0,"₹1,088,600",4,,16.0,Active
+EMP1233,DIYA CHOPRA,Male,22,IT Support,Associate,Chennai,Bachelor's,2019-05-05,1.0,498400,4,23.0,14.0,Active
+EMP1588,Arjun Kumar,Female,46,Sales,Senior Analyst,Chennai,,06 Nov 2023,19.0,"₹993,200",2,68.0,11.0,Active
+EMP1475,Aditya Patel,Male,30,HR,Analyst,Chandigarh,Bachelor's,01/08/2021,9.0,"₹594,900",1,35.0,13.0,Active
+EMP1973,  Diya Iyer  ,Female,31,IT-Support,Associate,Chandigarh,Bachelor's,2015-06-03,7.0,"₹673,700",3,75.0,,Active
+EMP1952,Arjun Gupta,Female,49,Engineering,Lead,Bangalore,Master's,2021-09-08,27.0,1654500,3,65.0,12.0,Resigned
+EMP1599,Nikhil Malhotra,Male,45,IT-Support,Analyst,Pune,Master's,2018-11-27,24.0,811000,1,21.0,8.0,Terminated
+EMP1421,Riya Sharma,Female,51,Engineering,Analyst,new delhi,Bachelor's,2022-08-12,0.0,918800,4,34.0,,Active
+EMP1687,SAHIL DAS,Female,57,Marketing,Lead,Mumbai,Bachelor's,2020-08-04,13.0,830800,3,47.0,8.0,Active
+EMP1182,Ananya Kaur,Female,,Operations,Analyst,Pune,,2021-01-10,,507300,3,,18.0,active
+EMP1617,Simran Patel,Male,37,Operations,Associate,Jalandhar,Master's,2015-08-14,10.0,"663,000",4,75.0,9.0,Active
+EMP1332,Pooja Bansal,Male,150,Operations,Associate,Pune,Master's,2024-05-06,10.0,682200,3,63.0,19.0,Active
+EMP1438,Amit Agarwal,Female,57,Sales,Associate,Bangalore,Master's,2024-08-09,16.0,742400,,36.0,19.0,Active
+EMP1049,Simran Singh,Female,48,Sales,Associate,Chandigarh,Bachelor's,11/10/2017,25.0,"1,010,400",3,15.0,6.0,Active
+EMP1959,Neha Kaur,Male,30,IT-Support,Analyst,Jalandhar,High School,,9.0,"607,100",4,35.0,20.0,Terminated
+EMP1005,Sneha Das,Male,36,OPERATIONS,Senior Analyst,Chandigarh,,2016-02-10,15.0,99000000,1,15.0,6.0,Active
+EMP1529,Priya Patel,F,26,Marketing,Analyst,Pune,High School,19/08/2019,5.0,638500,,50.0,16.0,Active
+EMP1234,Ishaan Iyer,Female,43,marketing ,Associate,Bengaluru,Master's,2015-10-30,20.0,887000,2,40.0,19.0,Active
+EMP1486,Rahul Jain,Male,34,Operations,Senior Analyst,Hyderabad,Master's,,5.0,"627,000",3,52.0,7.0,Active
+EMP1988,  Riya Patel  ,Female,37,engineering ,Lead,Delhi,Bachelor's,2024-08-24,9.0,1094300,2,41.0,22.0,Terminated
+EMP1497,Sneha Malhotra,female,40,  Engineering,Senior Analyst,Bengaluru,Bachelor's,2024-07-19,18.0,1362600,3,23.0,9.0,Active
+EMP1884,Aditya Kumar,,28,Finance,Lead,Mumbai,Bachelor's,2022-11-16,7.0,-50000,2,5.0,0.0,Active
+EMP1982,Nikhil Agarwal,Female,47,Engineering,Analyst,Chandigarh,,03 Oct 2019,19.0,1473000,3,65.0,13.0,Terminated
+EMP1106,Jaspreet Nair,female,,Marketing,Analyst,Hyderabad,Master's,2021-01-31,23.0,906600,4,50.0,18.0,Active
+EMP1443,Vivaan Kumar,Male,30,Finance,Analyst,Delhi,PhD,20 Aug 2015,6.0,907300,3,69.0,19.0,Active
+EMP1930,Manpreet Mehta,Male,48,Finance,Analyst,Chandigarh,Bachelor's,16/03/2017,12.0,975300,4,11.0,14.0,Active
+EMP1488,Aditya Chopra,female,38,Engineering,Associate,Chennai,Master's,2018-07-27,4.0,969700,1,17.0,0.0,Active
+EMP1646,NEHA SHARMA,Female,46,Marketing,Analyst,Pune,Master's,2016-02-18,8.0,598100,3,34.0,19.0,Active
+EMP1012,Jaspreet Malhotra,Male,23,Engineering,Senior Analyst,Delhi,Master's,2015-04-21,2.0,953800,2,28.0,10.0,Active
+EMP1738,Rahul Reddy,male,47,Marketing,Senior Analyst,Pune,Bachelor's,2017-02-14,3.0,"599,100",3,54.0,7.0,Active
+EMP1726,Vivaan Gupta,Male,26,Operations,Lead,new delhi,Bachelor's,03 Nov 2021,5.0,614800,1,71.0,10.0,Terminated
+EMP1190,Aarav Iyer,Male,22,Engineering,Associate,Mumbai,,21/05/2017,1.0,N/A,3,75.0,0.0,Active
+EMP1374,Arjun Kumar,F,47,Sales,Analyst,Jalandhar,Bachelor's,2021-05-01,3.0,636400,3,26.0,16.0,Active
+EMP1832,SNEHA REDDY,male,52,Sales,Analyst,Jalandhar,Bachelor's,2021-05-14,2.0,677900,3,57.0,16.0,Active
+EMP1282,,Male,58,Sales,Associate,Delhi,Master's,2016-03-24,22.0,829400,4,57.0,7.0,active
+EMP1029,Manpreet Bansal,Male,55,Finance,Analyst,Chennai,Bachelor's,2016-02-01,3.0,748300,2,57.0,0.0,Active
+EMP1169,Kavya Das,female,45,Sales,Senior Analyst,Chennai,Bachelor's,2022-01-24,2.0,699600,,,3.0,Resigned
+EMP1180,Tanvi Joshi,Female,30,Operations,Lead,Hyderabad,Master's,2019-01-21,9.0,N/A,,,,Active
+EMP1100,Meera Iyer,Female,35,Marketing,Lead,,Master's,05/10/2023,14.0,837100,1,25.0,22.0,Active
+EMP1197,Gurpreet Joshi,Female,52,Finance,Associate,Pune,Bachelor's,2020-08-30,19.0,1045200,2,32.0,11.0,Active
+EMP1495,Meera Kaur,Male,42,  Finance,Manager,new delhi,Bachelor's,,21.0,974000,4,51.0,1.0,Resigned
+EMP1721,Yash Nair,Female,44,OPERATIONS,Analyst,Mumbai,Bachelor's,05 Dec 2020,10.0,653400,2,49.0,4.0,Active
+EMP1647,Yash Kaur,Female,,Operations,Analyst,Delhi,Bachelor's,2016-09-18,3.0,"₹573,100",4,20.0,23.0,Active
+EMP1044,Jaspreet Yadav,Male,29,I.T. Support,Senior Analyst,Hyderabad,Bachelor's,2017-02-13,,"₹506,500",3,2.0,6.0,Active
+EMP1598,Gurpreet Das,,32,I.T. Support,Lead,Bangalore,Master's,17 Aug 2020,11.0,605800,3,7.0,2.0,Active
+EMP1710,Yash Das,Male,35,I.T. Support,Manager,Mumbai,Bachelor's,2021-02-21,14.0,647400,3,,16.0,Resigned
+EMP1373,Sneha Patel,Male,41,Engineering,Associate,Delhi,Bachelor's,,,1537700,3,,9.0,Active
+EMP1678,Meera Singh,Female,42,Marketing,Associate,Chennai,Bachelor's,2015-09-29,17.0,873900,5,24.0,10.0,Active
+EMP1968,Karan Chopra,Female,44,Finance,Analyst,Bengaluru,Bachelor's,2021-02-26,0.0,803500,4,48.0,9.0,Active
+EMP1648,Rohan Bansal,Female,59,  Marketing,Associate,Chandigarh,Master's,2019-06-21,,829400,4,45.0,12.0,Active
+EMP1797,  Gurpreet Kumar  ,Female,24,Sales,Senior Analyst,Mumbai,Bachelor's,2020-03-20,3.0,642500,,,24.0,active
+EMP1847,DIYA BANSAL,Male,35,HR,Senior Analyst,,Master's,2017-12-24,14.0,634800,,46.0,24.0,Resigned
+EMP1460,Sahil Chopra,Male,37,OPERATIONS,Analyst,Pune,Bachelor's,2016-07-01,13.0,"590,400",3,62.0,3.0,Active
+EMP1908,Rohan Mehta,Male,29,IT Support,Analyst,Bangalore,Bachelor's,2020-03-14,7.0,561600,3,48.0,12.0,Active
+EMP1413,Harpreet Joshi,Female,25,FINANCE,Associate,Mumbai,Master's,28/11/2023,4.0,844000,4,14.0,9.0,Active
+EMP1131,Saanvi Iyer,female,39,Operations,Manager,Chandigarh,Bachelor's,2017-06-08,18.0,708300,2,70.0,3.0,Active
+EMP1039,Amit Bansal,Male,29,Operations,Senior Analyst,Pune,Bachelor's,2020-08-14,8.0,594500,4,1.0,15.0,Active
+EMP1434,Neha Sharma,Male,30,Marketing,Associate,Bangalore,Master's,2017-03-19,9.0,724200,4,17.0,4.0,active
+EMP1215,ADITYA AGARWAL,Male,32,ENGINEERING,Senior Analyst,Pune,Bachelor's,2020-11-22,3.0,99000000,4,5.0,20.0,Active
+EMP1555,Vikram Gupta,Male,39,Marketing,Senior Analyst,Chandigarh,Bachelor's,2020-05-30,18.0,884900,3,69.0,18.0,Resigned
+EMP1566,Jaspreet Mishra,Female,38,HR,Manager,Chandigarh,Master's,2016-04-14,13.0,642900,4,73.0,2.0,Active
+EMP1762,Vikram Sharma,,43,Engineering,Associate,Chandigarh,Bachelor's,,4.0,1092900,3,36.0,3.0,Active
+EMP1474,Yash Mehta,Male,33,Sales,Analyst,Chandigarh,Bachelor's,2024-06-29,12.0,99000000,3,0.0,8.0,Active
+EMP1456,Karan Das,Female,50,Finance,Lead,Jalandhar,Master's,2019-01-25,6.0,945900,3,73.0,0.0,Active
+EMP1811,Riya Sharma,,38,Operations,Associate,Chennai,Bachelor's,2023-09-08,,759800,3,15.0,,Active
+EMP1260,Meera Singh,Male,38,Marketing,Associate,Pune,Bachelor's,2017-05-07,3.0,572700,1,39.0,23.0,Active
+EMP1816,ADITYA JOSHI,Female,,Engineering,Analyst,Bangalore,High School,19/09/2020,13.0,1160600,4,1.0,21.0,Resigned
+EMP1035,Jaspreet Kumar,F,58,OPERATIONS,Senior Analyst,Hyderabad,High School,2016-11-24,24.0,695100,2,53.0,17.0,Active
+EMP1827,Diya Gupta,Female,42,Engineering,Analyst,Mumbai,Master's,2017-09-08,21.0,"1,340,500",3,69.0,7.0,Active
+EMP1911,Arjun Joshi,Male,58,Engineering,Analyst,Bangalore,Master's,2021-04-26,22.0,1557100,4,54.0,1.0,Active
+EMP1309,Vivaan Singh,Female,57,Operations,Associate,new delhi,Bachelor's,2017-11-05,12.0,678400,,17.0,15.0,Resigned
+EMP1276,Nikhil Patel,male,24,Finance,Analyst,Chandigarh,,2019-11-01,,770500,3,44.0,10.0,Active
+EMP1636,Riya Bansal,Male,42,Sales,Manager,Delhi,High School,2018-04-18,21.0,"1,125,400",2,29.0,18.0,Active
+EMP1654,Priya Joshi,Female,47,Sales,Analyst,Delhi,,07/03/2022,,980200,4,-10.0,0.0,Active
+EMP1622,Sahil Das,Male,,Engineering,Analyst,Jalandhar,Bachelor's,2022-09-03,9.0,1137700,5,68.0,7.0,Resigned
+EMP1835,Manpreet Chopra,Female,49,Marketing,Analyst,Delhi,Master's,2022-08-29,6.0,670600,5,4.0,21.0,Resigned
+EMP1844,Yash Verma,M,56,Engineering,Lead,Chennai,Bachelor's,2016-05-15,20.0,1582000,3,68.0,13.0,Active
+EMP1393,AARAV BANSAL,male,29,HR,Associate,Delhi,Bachelor's,2016-03-22,8.0,590500,3,25.0,15.0,Active
+EMP1647,Yash Kaur,Female,,Operations,Analyst,Delhi,Bachelor's,2016-09-18,3.0,"₹573,100",4,20.0,23.0,Active
+EMP1107,Manpreet Mehta,Male,36,IT Support,Senior Analyst,,Bachelor's,25 Sep 2016,6.0,687800,3,17.0,17.0,Active
+EMP1349,  Vivaan Verma  ,Female,51,HR,Analyst,Chandigarh,Master's,01/02/2020,12.0,612100,5,37.0,1.0,Terminated
+EMP1524,Harpreet Singh,Male,33,I.T. Support,Analyst,Hyderabad,Master's,2018-05-23,12.0,664700,2,59.0,18.0,Active
+EMP1784,Riya Das,Female,59,Engineering,Analyst,Bangalore,Bachelor's,2018-03-03,29.0,"1,703,600",,33.0,9.0,Active
+EMP1047,Sahil Mehta,Female,50,Finance,Senior Analyst,Jalandhar,Bachelor's,21 Aug 2021,26.0,1164600,3,13.0,10.0,Active
+EMP1954,Vivaan Iyer,male,44,Finance,Associate,Jalandhar,Master's,2018-07-28,7.0,882900,5,40.0,11.0,Active
+EMP1203,  Neha Singh  ,Male,27,Engineering,Senior Analyst,Pune,Bachelor's,2015-08-31,5.0,N/A,2,78.0,4.0,Active
+EMP1600,,Female,38,Sales,Associate,Chandigarh,,2023-10-13,17.0,940300,3,77.0,24.0,Active
+EMP1631,NEHA YADAV,Female,42,Sales,Lead,Chennai,Bachelor's,2022-10-28,15.0,802000,4,25.0,13.0,Active
+EMP1021,Gurpreet Reddy,Female,26,ENGINEERING,Senior Analyst,Bangalore,Bachelor's,2015-12-31,5.0,"1,038,500",3,48.0,24.0,Active
+EMP1402,Manpreet Mishra,Female,27,Operations,Analyst,Delhi,,2015-06-09,6.0,605200,9,3.0,3.0,active
+EMP1946,Sahil Agarwal,Female,22,Engineering,Associate,Delhi,Master's,09 Sep 2019,1.0,1029600,4,57.0,19.0,Active
+EMP1083,Arjun Kumar,Female,31,Engineering,Senior Analyst,Chandigarh,PhD,2020-06-01,0.0,996200,2,30.0,10.0,Active
+EMP1130,Jaspreet Kumar,female,35,Engineering,Analyst,Mumbai,Bachelor's,13/06/2022,14.0,1486600,4,78.0,9.0,Active
+EMP1415,Rohan Gupta,Male,37,Engineering,Associate,Delhi,Master's,2023-04-10,,1269500,5,37.0,8.0,active
+EMP1895,Pooja Joshi,Female,57,Engineering,Senior Analyst,,,2021-07-30,14.0,1129300,5,33.0,17.0,Active
+EMP1977,Isha Nair,Female,59,Marketing,Associate,Bangalore,Bachelor's,2024-05-13,0.0,574900,3,53.0,19.0,active
+EMP1989,Vivaan Mishra,Male,40,Finance,Lead,Bangalore,Master's,2020-08-21,19.0,1198400,1,,15.0,Resigned
+EMP1841,Vivaan Mishra,Female,40,Sales,Senior Analyst,Bangalore,High School,2019-08-04,10.0,696300,3,52.0,7.0,Active
+EMP1741,Saanvi Singh,Male,33,Operations,Associate,Bangalore,Bachelor's,12/04/2021,12.0,650700,3,2.0,10.0,Active
+EMP1697,Kavya Chopra,Male,37,HR,Associate,Chennai,Bachelor's,2015-12-27,14.0,-50000,5,17.0,0.0,Active
+EMP1286,Saanvi Sharma,Female,26,Operations,Senior Analyst,Bengaluru,Bachelor's,2015-07-08,5.0,"617,400",3,48.0,17.0,Active
+EMP1123,Manpreet Nair,Female,45,Engineering,Analyst,Pune,Master's,02/08/2018,12.0,1070400,3,23.0,5.0,Active
+EMP1033,,Female,26,Sales,Associate,Bangalore,Bachelor's,2016-09-25,4.0,"₹641,300",2,69.0,19.0,Resigned
+EMP1787,,Male,22,Finance,Associate,Pune,Bachelor's,09/05/2023,1.0,728900,2,11.0,17.0,active
+EMP1516,Gurpreet Patel,Female,28,Engineering,Senior Analyst,Chennai,,2019-04-03,7.0,"₹1,088,100",3,23.0,16.0,Active
+EMP1923,  Priya Kaur  ,Female,37,Marketing,Lead,Hyderabad,High School,2016-07-14,16.0,920900,3,20.0,16.0,Active
+EMP1019,Saanvi Malhotra,Male,50,Sales,Associate,Chennai,Bachelor's,2020-10-30,25.0,1044500,3,46.0,14.0,Active
+EMP1496,Ishaan Nair,Female,25,Finance,Senior Analyst,Jalandhar,Bachelor's,2019-01-16,4.0,776400,4,0.0,,Resigned
+EMP1219,Aditya Reddy,Male,38,Engineering,Analyst,Bengaluru,Bachelor's,2021-12-27,17.0,"1,557,500",3,71.0,15.0,Active
+EMP1891,Aarav Das,Female,57,I.T. Support,Senior Analyst,Hyderabad,Bachelor's,09/08/2017,4.0,447100,1,20.0,,Resigned
+EMP1579,Karan Patel,Female,24,I.T. Support,Associate,Chennai,Master's,25/07/2019,3.0,544700,5,19.0,6.0,Active
+EMP1481,Tanvi Gupta,Female,31,Engineering,Senior Analyst,Chandigarh,Bachelor's,2022-02-03,10.0,1055800,5,40.0,1.0,Active
+EMP1931,Tanvi Reddy,Female,24,Engineering,Analyst,Mumbai,Bachelor's,2017-05-16,3.0,943200,9,65.0,12.0,active
+EMP1356,Gurpreet Mishra,Male,24,  Sales,Analyst,Jalandhar,Bachelor's,,3.0,654600,3,16.0,18.0,Resigned
+EMP1661,Amit Joshi,Female,39,Sales,Manager,Delhi,Master's,2021-08-12,13.0,827600,3,77.0,4.0,Resigned
+EMP1224,SNEHA MEHTA,Male,45,OPERATIONS,Associate,Jalandhar,High School,24 Sep 2022,14.0,708100,3,7.0,22.0,Active
+EMP1759,Rahul Jain,Male,43,FINANCE,Associate,Delhi,Bachelor's,2017-10-08,13.0,1139700,2,75.0,10.0,Active
+EMP1092,Rahul Nair,Female,49,Finance,Manager,Pune,Master's,2015-07-16,24.0,1138800,3,37.0,17.0,Resigned
+EMP1803,Diya Chopra,Male,22,Finance,Associate,Pune,Bachelor's,2015-04-09,1.0,"₹717,000",3,49.0,4.0,Active
+EMP1745,Saanvi Jain,Male,59,Operations,Senior Analyst,Chennai,Master's,2016-03-05,29.0,973600,5,20.0,5.0,Active
+EMP1279,Jaspreet Joshi,Female,49,Marketing,Associate,Chandigarh,Master's,2020-07-18,13.0,"764,800",4,29.0,8.0,Active
+EMP1764,AARAV IYER,Male,37,HR,Associate,Bangalore,Bachelor's,2019-11-16,10.0,549700,3,8.0,6.0,Active
+EMP1604,Saanvi Das,Female,57,HR,Lead,Mumbai,Master's,01 Oct 2021,25.0,721600,3,70.0,23.0,Active
+EMP1041,Diya Yadav,Female,,Operations,Lead,Mumbai,High School,2019-05-17,12.0,"771,300",3,4.0,4.0,Active
+EMP1400,Aarav Patel,Male,52,Finance,Associate,Pune,Bachelor's,30 May 2018,,677400,,76.0,8.0,Active
+EMP1257,Yash Singh,Female,29,Operations,Analyst,Chandigarh,PhD,2015-08-01,8.0,588900,5,3.0,15.0,Active
+EMP1944,Vivaan Nair,female,26,Engineering,Associate,Delhi,PhD,2022-04-09,5.0,899600,1,39.0,20.0,Active
+EMP1494,Rohan Mishra,Male,57,Operations,Associate,Bangalore,Bachelor's,2024-03-18,18.0,668900,4,68.0,19.0,Active
+EMP1772,Kavya Chopra,Male,42,Operations,Senior Analyst,Chennai,Master's,2018-10-30,15.0,676800,1,63.0,3.0,Resigned
+EMP1550,Rahul Jain,Female,38,Finance,Manager,Jalandhar,Bachelor's,2018-08-05,11.0,898900,5,70.0,16.0,Active
+EMP1201,Arjun Das,Male,,IT-Support,Lead,Bangalore,Bachelor's,,,740500,4,79.0,4.0,Active
+EMP1312,Vikram Gupta,Female,57,sales ,Analyst,Hyderabad,Bachelor's,2021-12-18,16.0,1001300,3,16.0,6.0,Active
+EMP1290,ADITYA YADAV,Male,37,I.T. Support,Analyst,Hyderabad,Bachelor's,2023-02-05,,764700,3,6.0,16.0,Resigned
+EMP1763,Arjun Singh,Male,,Engineering,Associate,Bengaluru,Master's,2017-03-15,25.0,1343300,1,2.0,14.0,active
+EMP1949,Manpreet Patel,Female,28,Operations,Associate,Hyderabad,,2024-07-20,3.0,589200,3,62.0,7.0,Active
+EMP1183,Rahul Patel,Female,24,engineering ,Associate,Chandigarh,Master's,2022-10-19,3.0,870600,4,72.0,1.0,Resigned
+EMP1910,Arjun Mishra,Male,30,Marketing,Analyst,Mumbai,,29 Jan 2017,,"655,700",4,65.0,12.0,Active
+EMP1250,Ananya Bansal,Female,34,Finance,Lead,Chennai,Bachelor's,2023-08-29,,"835,100",1,27.0,1.0,Active
+EMP1823,Meera Bansal,Female,28,IT Support,Associate,Delhi,High School,2016-01-13,7.0,518000,5,11.0,12.0,Active
+EMP1940,Karan Mehta,female,42,I.T. Support,Associate,Delhi,Bachelor's,2017-12-06,21.0,761900,5,,7.0,Active
+EMP1391,Ananya Singh,Male,41,Operations,Senior Analyst,Chennai,Bachelor's,2017-11-13,12.0,649800,3,,12.0,Active
+EMP1904,Aditya Das,Female,55,Sales,Analyst,Chennai,Bachelor's,2019-12-30,27.0,1079200,3,22.0,24.0,Active
+EMP1730,JASPREET PATEL,,49,  HR,Lead,Chennai,Master's,2020-09-17,27.0,761500,,59.0,22.0,Active
+EMP1554,Yash Sharma,F,37,Engineering,Associate,Jalandhar,Master's,2021-08-01,16.0,1339900,2,34.0,21.0,Resigned
+EMP1366,Riya Mishra,Male,45,Engineering,Senior Analyst,Bangalore,Bachelor's,2022-05-13,18.0,1565300,3,42.0,5.0,Active
+EMP1345,Isha Mishra,Male,50,HR,Senior Analyst,Jalandhar,Bachelor's,2018-07-26,11.0,688000,2,74.0,14.0,Active
+EMP1535,Harpreet Gupta,female,24,,Senior Analyst,Chandigarh,Bachelor's,2021-01-27,3.0,697500,4,30.0,4.0,Active
+EMP1919,Kavya Chopra,Male,45,Marketing,Analyst,Chandigarh,Bachelor's,16/01/2018,21.0,723400,2,75.0,13.0,Terminated
+EMP1211,Manpreet Chopra,Female,32,sales ,Senior Analyst,new delhi,Bachelor's,2020-06-26,11.0,842300,4,78.0,0.0,Active
+EMP1502,Ananya Iyer,Female,33,IT-Support,Associate,Bangalore,Master's,2022-06-21,5.0,562300,9,63.0,3.0,Active
+EMP1537,Rahul Kumar,male,27,  Sales,Analyst,Chandigarh,Bachelor's,2018-06-19,1.0,552700,4,78.0,18.0,Active
+EMP1175,Sneha Sharma,Female,43,FINANCE,Associate,Chennai,Bachelor's,2017-11-26,7.0,957500,2,79.0,4.0,Active
