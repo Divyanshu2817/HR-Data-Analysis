@@ -1,0 +1,797 @@
+{
+ "descriptive": [
+  {
+   "variable": "age",
+   "mean": 40.42,
+   "median": 40.0,
+   "mode": 40,
+   "std": 10.6,
+   "variance": 112.26,
+   "min": 22,
+   "max": 59,
+   "range": 37,
+   "Q1": 31.0,
+   "Q3": 49.25,
+   "IQR": 18.25,
+   "CV_%": 26.21,
+   "skewness": 0.04,
+   "kurtosis": -1.1
+  },
+  {
+   "variable": "years_experience",
+   "mean": 10.64,
+   "median": 10.0,
+   "mode": 10,
+   "std": 7.31,
+   "variance": 53.38,
+   "min": 0,
+   "max": 29,
+   "range": 29,
+   "Q1": 5.0,
+   "Q3": 16.0,
+   "IQR": 11.0,
+   "CV_%": 68.69,
+   "skewness": 0.57,
+   "kurtosis": -0.52
+  },
+  {
+   "variable": "annual_salary",
+   "mean": 847430.35,
+   "median": 793850.0,
+   "mode": 1140450,
+   "std": 270222.87,
+   "variance": 73020401382.76,
+   "min": 409000,
+   "max": 1931700,
+   "range": 1522700,
+   "Q1": 641900.0,
+   "Q3": 1013625.0,
+   "IQR": 371725.0,
+   "CV_%": 31.89,
+   "skewness": 0.85,
+   "kurtosis": 0.28
+  },
+  {
+   "variable": "performance_rating",
+   "mean": 3.24,
+   "median": 3.0,
+   "mode": 3,
+   "std": 0.98,
+   "variance": 0.96,
+   "min": 1,
+   "max": 5,
+   "range": 4,
+   "Q1": 3.0,
+   "Q3": 4.0,
+   "IQR": 1.0,
+   "CV_%": 30.2,
+   "skewness": -0.08,
+   "kurtosis": -0.04
+  },
+  {
+   "variable": "training_hours",
+   "mean": 39.83,
+   "median": 40.0,
+   "mode": 40,
+   "std": 22.42,
+   "variance": 502.51,
+   "min": 0,
+   "max": 79,
+   "range": 79,
+   "Q1": 21.0,
+   "Q3": 58.0,
+   "IQR": 37.0,
+   "CV_%": 56.28,
+   "skewness": -0.03,
+   "kurtosis": -1.06
+  },
+  {
+   "variable": "absent_days",
+   "mean": 12.21,
+   "median": 12.0,
+   "mode": 12,
+   "std": 7.12,
+   "variance": 50.72,
+   "min": 0,
+   "max": 24,
+   "range": 24,
+   "Q1": 6.0,
+   "Q3": 18.0,
+   "IQR": 12.0,
+   "CV_%": 58.31,
+   "skewness": -0.02,
+   "kurtosis": -1.13
+  }
+ ],
+ "categorical": {
+  "department": [
+   {
+    "department": "Engineering",
+    "count": 250,
+    "percent": 25.0
+   },
+   {
+    "department": "Sales",
+    "count": 182,
+    "percent": 18.2
+   },
+   {
+    "department": "Operations",
+    "count": 146,
+    "percent": 14.6
+   },
+   {
+    "department": "Finance",
+    "count": 127,
+    "percent": 12.7
+   },
+   {
+    "department": "Marketing",
+    "count": 105,
+    "percent": 10.5
+   },
+   {
+    "department": "IT Support",
+    "count": 97,
+    "percent": 9.7
+   },
+   {
+    "department": "HR",
+    "count": 83,
+    "percent": 8.3
+   },
+   {
+    "department": "Unknown",
+    "count": 10,
+    "percent": 1.0
+   }
+  ],
+  "gender": [
+   {
+    "gender": "Male",
+    "count": 495,
+    "percent": 49.5
+   },
+   {
+    "gender": "Female",
+    "count": 480,
+    "percent": 48.0
+   },
+   {
+    "gender": "Not Specified",
+    "count": 25,
+    "percent": 2.5
+   }
+  ],
+  "education": [
+   {
+    "education": "Bachelor's",
+    "count": 500,
+    "percent": 50.0
+   },
+   {
+    "education": "Master's",
+    "count": 309,
+    "percent": 30.9
+   },
+   {
+    "education": "High School",
+    "count": 83,
+    "percent": 8.3
+   },
+   {
+    "education": "Not Specified",
+    "count": 70,
+    "percent": 7.0
+   },
+   {
+    "education": "PhD",
+    "count": 38,
+    "percent": 3.8
+   }
+  ],
+  "employment_status": [
+   {
+    "employment_status": "Active",
+    "count": 837,
+    "percent": 83.7
+   },
+   {
+    "employment_status": "Resigned",
+    "count": 110,
+    "percent": 11.0
+   },
+   {
+    "employment_status": "Terminated",
+    "count": 53,
+    "percent": 5.3
+   }
+  ],
+  "job_title": [
+   {
+    "job_title": "Associate",
+    "count": 309,
+    "percent": 30.9
+   },
+   {
+    "job_title": "Analyst",
+    "count": 296,
+    "percent": 29.6
+   },
+   {
+    "job_title": "Senior Analyst",
+    "count": 200,
+    "percent": 20.0
+   },
+   {
+    "job_title": "Manager",
+    "count": 111,
+    "percent": 11.1
+   },
+   {
+    "job_title": "Lead",
+    "count": 84,
+    "percent": 8.4
+   }
+  ],
+  "city": [
+   {
+    "city": "Bangalore",
+    "count": 161,
+    "percent": 16.1
+   },
+   {
+    "city": "Delhi",
+    "count": 140,
+    "percent": 14.0
+   },
+   {
+    "city": "Chennai",
+    "count": 120,
+    "percent": 12.0
+   },
+   {
+    "city": "Pune",
+    "count": 117,
+    "percent": 11.7
+   },
+   {
+    "city": "Hyderabad",
+    "count": 113,
+    "percent": 11.3
+   },
+   {
+    "city": "Mumbai",
+    "count": 113,
+    "percent": 11.3
+   },
+   {
+    "city": "Jalandhar",
+    "count": 113,
+    "percent": 11.3
+   },
+   {
+    "city": "Chandigarh",
+    "count": 93,
+    "percent": 9.3
+   },
+   {
+    "city": "Unknown",
+    "count": 30,
+    "percent": 3.0
+   }
+  ]
+ },
+ "dept_summary": [
+  {
+   "department": "Engineering",
+   "headcount": 250,
+   "mean_salary": 1180184.8,
+   "median_salary": 1140450.0,
+   "mean_rating": 3.07,
+   "mean_training": 39.0,
+   "mean_absent": 12.94,
+   "attrition_rate_pct": 16.0
+  },
+  {
+   "department": "Finance",
+   "headcount": 127,
+   "mean_salary": 912279.92,
+   "median_salary": 888050.0,
+   "mean_rating": 3.28,
+   "mean_training": 42.93,
+   "mean_absent": 10.8,
+   "attrition_rate_pct": 13.39
+  },
+  {
+   "department": "Sales",
+   "headcount": 182,
+   "mean_salary": 794358.79,
+   "median_salary": 779000.0,
+   "mean_rating": 3.25,
+   "mean_training": 40.68,
+   "mean_absent": 12.74,
+   "attrition_rate_pct": 14.29
+  },
+  {
+   "department": "Marketing",
+   "headcount": 105,
+   "mean_salary": 740430.48,
+   "median_salary": 722800.0,
+   "mean_rating": 3.24,
+   "mean_training": 38.73,
+   "mean_absent": 12.99,
+   "attrition_rate_pct": 24.76
+  },
+  {
+   "department": "Operations",
+   "headcount": 146,
+   "mean_salary": 652776.71,
+   "median_salary": 646600.0,
+   "mean_rating": 3.35,
+   "mean_training": 39.94,
+   "mean_absent": 10.73,
+   "attrition_rate_pct": 14.38
+  },
+  {
+   "department": "IT Support",
+   "headcount": 97,
+   "mean_salary": 641074.23,
+   "median_salary": 640400.0,
+   "mean_rating": 3.2,
+   "mean_training": 37.25,
+   "mean_absent": 11.03,
+   "attrition_rate_pct": 18.56
+  },
+  {
+   "department": "HR",
+   "headcount": 83,
+   "mean_salary": 574431.33,
+   "median_salary": 553500.0,
+   "mean_rating": 3.42,
+   "mean_training": 40.04,
+   "mean_absent": 13.46,
+   "attrition_rate_pct": 16.87
+  }
+ ],
+ "outliers_iqr": {
+  "age": 0,
+  "years_experience": 0,
+  "annual_salary": 13,
+  "performance_rating": 49,
+  "training_hours": 0,
+  "absent_days": 0
+ },
+ "normality": [
+  {
+   "variable": "age",
+   "statistic": 377.8,
+   "p_value": 9.176072549391255e-83,
+   "normal_at_5pct": false
+  },
+  {
+   "variable": "years_experience",
+   "statistic": 68.22,
+   "p_value": 1.5331580563224257e-15,
+   "normal_at_5pct": false
+  },
+  {
+   "variable": "annual_salary",
+   "statistic": 96.39,
+   "p_value": 1.1738564675241516e-21,
+   "normal_at_5pct": false
+  },
+  {
+   "variable": "performance_rating",
+   "statistic": 1.12,
+   "p_value": 0.5708649982254783,
+   "normal_at_5pct": true
+  },
+  {
+   "variable": "training_hours",
+   "statistic": 299.78,
+   "p_value": 8.019366966378682e-66,
+   "normal_at_5pct": false
+  },
+  {
+   "variable": "absent_days",
+   "statistic": 460.84,
+   "p_value": 8.519616661691386e-101,
+   "normal_at_5pct": false
+  },
+  {
+   "variable": "log_salary",
+   "statistic": 48.2,
+   "p_value": 3.421597355259624e-11,
+   "normal_at_5pct": false
+  }
+ ],
+ "corr_spearman": [
+  {
+   "variable": "age",
+   "age": 1.0,
+   "years_experience": 0.43,
+   "annual_salary": 0.21,
+   "performance_rating": 0.04,
+   "training_hours": 0.06,
+   "absent_days": -0.01
+  },
+  {
+   "variable": "years_experience",
+   "age": 0.43,
+   "years_experience": 1.0,
+   "annual_salary": 0.5,
+   "performance_rating": 0.01,
+   "training_hours": 0.08,
+   "absent_days": 0.01
+  },
+  {
+   "variable": "annual_salary",
+   "age": 0.21,
+   "years_experience": 0.5,
+   "annual_salary": 1.0,
+   "performance_rating": -0.06,
+   "training_hours": 0.05,
+   "absent_days": 0.04
+  },
+  {
+   "variable": "performance_rating",
+   "age": 0.04,
+   "years_experience": 0.01,
+   "annual_salary": -0.06,
+   "performance_rating": 1.0,
+   "training_hours": -0.04,
+   "absent_days": 0.0
+  },
+  {
+   "variable": "training_hours",
+   "age": 0.06,
+   "years_experience": 0.08,
+   "annual_salary": 0.05,
+   "performance_rating": -0.04,
+   "training_hours": 1.0,
+   "absent_days": -0.04
+  },
+  {
+   "variable": "absent_days",
+   "age": -0.01,
+   "years_experience": 0.01,
+   "annual_salary": 0.04,
+   "performance_rating": 0.0,
+   "training_hours": -0.04,
+   "absent_days": 1.0
+  }
+ ],
+ "tukey_sig_pairs": 18,
+ "tukey_total_pairs": 21,
+ "hypothesis_tests": [
+  {
+   "id": "H1",
+   "question": "Is average salary different between male and female employees?",
+   "test": "Welch t-test",
+   "statistic": 0.045,
+   "p_value": 0.9642886277853678,
+   "effect_size": "Cohen d = 0.003",
+   "decision": "Fail to reject H0 (not significant)",
+   "note": "Mean male 847,877 vs female 847,099"
+  },
+  {
+   "id": "H1b",
+   "question": "Same question, non-parametric check",
+   "test": "Mann-Whitney U",
+   "statistic": 120213.5,
+   "p_value": 0.7478853527059579,
+   "effect_size": "-",
+   "decision": "Fail to reject H0 (not significant)",
+   "note": ""
+  },
+  {
+   "id": "H2",
+   "question": "Does salary differ across departments?",
+   "test": "One-way ANOVA",
+   "statistic": 286.288,
+   "p_value": 9.12087012799973e-212,
+   "effect_size": "eta squared = 0.636",
+   "decision": "Reject H0 (significant)",
+   "note": ""
+  },
+  {
+   "id": "H2b",
+   "question": "Same question, non-parametric check",
+   "test": "Kruskal-Wallis",
+   "statistic": 637.69,
+   "p_value": 1.7230477102940594e-134,
+   "effect_size": "-",
+   "decision": "Reject H0 (significant)",
+   "note": ""
+  },
+  {
+   "id": "H3",
+   "question": "Does performance rating differ across departments?",
+   "test": "Kruskal-Wallis (ordinal data)",
+   "statistic": 9.618,
+   "p_value": 0.14167494550361073,
+   "effect_size": "eta squared = 0.013",
+   "decision": "Fail to reject H0 (not significant)",
+   "note": ""
+  },
+  {
+   "id": "H4a",
+   "question": "Is performance rating related to training_hours?",
+   "test": "Spearman correlation",
+   "statistic": -0.035,
+   "p_value": 0.2663445301267494,
+   "effect_size": "rho = -0.035",
+   "decision": "Fail to reject H0 (not significant)",
+   "note": ""
+  },
+  {
+   "id": "H4b",
+   "question": "Is performance rating related to absent_days?",
+   "test": "Spearman correlation",
+   "statistic": 0.0,
+   "p_value": 0.9967007499109387,
+   "effect_size": "rho = 0.000",
+   "decision": "Fail to reject H0 (not significant)",
+   "note": ""
+  },
+  {
+   "id": "H4c",
+   "question": "Is performance rating related to annual_salary?",
+   "test": "Spearman correlation",
+   "statistic": -0.059,
+   "p_value": 0.06376125537454523,
+   "effect_size": "rho = -0.059",
+   "decision": "Fail to reject H0 (not significant)",
+   "note": ""
+  },
+  {
+   "id": "H4d",
+   "question": "Is performance rating related to years_experience?",
+   "test": "Spearman correlation",
+   "statistic": 0.006,
+   "p_value": 0.8491030674615164,
+   "effect_size": "rho = 0.006",
+   "decision": "Fail to reject H0 (not significant)",
+   "note": ""
+  },
+  {
+   "id": "H5",
+   "question": "Do salaries rise with years of experience?",
+   "test": "Spearman correlation",
+   "statistic": 0.497,
+   "p_value": 1.9339270423653787e-63,
+   "effect_size": "rho = 0.497",
+   "decision": "Reject H0 (significant)",
+   "note": ""
+  },
+  {
+   "id": "H6",
+   "question": "Is age related to years of experience?",
+   "test": "Spearman correlation",
+   "statistic": 0.428,
+   "p_value": 7.842433833516189e-46,
+   "effect_size": "rho = 0.428",
+   "decision": "Reject H0 (significant)",
+   "note": ""
+  },
+  {
+   "id": "H7",
+   "question": "Does salary differ by education level?",
+   "test": "One-way ANOVA",
+   "statistic": 0.23,
+   "p_value": 0.8757667670335287,
+   "effect_size": "eta squared = 0.001",
+   "decision": "Fail to reject H0 (not significant)",
+   "note": ""
+  },
+  {
+   "id": "H8",
+   "question": "Is employment status (Active/Resigned/Terminated) associated with department?",
+   "test": "Chi-square test of independence",
+   "statistic": 10.129,
+   "p_value": 0.6046421776235276,
+   "effect_size": "Cramer V = 0.072",
+   "decision": "Fail to reject H0 (not significant)",
+   "note": ""
+  },
+  {
+   "id": "H9",
+   "question": "Is leaving the company associated with performance rating?",
+   "test": "Chi-square test of independence",
+   "statistic": 1.89,
+   "p_value": 0.7560070208658825,
+   "effect_size": "Cramer V = 0.043",
+   "decision": "Fail to reject H0 (not significant)",
+   "note": ""
+  },
+  {
+   "id": "H10",
+   "question": "Do employees who left have different absenteeism than active employees?",
+   "test": "Welch t-test",
+   "statistic": 0.812,
+   "p_value": 0.4178192221234768,
+   "effect_size": "Cohen d = 0.069",
+   "decision": "Fail to reject H0 (not significant)",
+   "note": ""
+  }
+ ],
+ "regression": {
+  "r2": 0.895784148097071,
+  "adj_r2": 0.8947196347987775,
+  "f_p": 0.0,
+  "n": 990,
+  "coef": [
+   {
+    "term": "Intercept",
+    "coef": 363396.4458,
+    "p_value": 0.0,
+    "ci_low": 328424.2038,
+    "ci_high": 398368.6878
+   },
+   {
+    "term": "dept: Engineering",
+    "coef": 600571.3167,
+    "p_value": 0.0,
+    "ci_low": 578712.6176,
+    "ci_high": 622430.0159
+   },
+   {
+    "term": "dept: Finance",
+    "coef": 330193.1137,
+    "p_value": 0.0,
+    "ci_low": 305919.4784,
+    "ci_high": 354466.749
+   },
+   {
+    "term": "dept: IT Support",
+    "coef": 54417.6514,
+    "p_value": 0.0,
+    "ci_low": 28679.4496,
+    "ci_high": 80155.8532
+   },
+   {
+    "term": "dept: Marketing",
+    "coef": 144555.2768,
+    "p_value": 0.0,
+    "ci_low": 119278.4847,
+    "ci_high": 169832.0689
+   },
+   {
+    "term": "dept: Operations",
+    "coef": 74388.9763,
+    "p_value": 0.0,
+    "ci_low": 50770.1867,
+    "ci_high": 98007.7658
+   },
+   {
+    "term": "dept: Sales",
+    "coef": 207535.8111,
+    "p_value": 0.0,
+    "ci_low": 184759.0618,
+    "ci_high": 230312.5604
+   },
+   {
+    "term": "years_experience",
+    "coef": 18595.7337,
+    "p_value": 0.0,
+    "ci_low": 17757.3619,
+    "ci_high": 19434.1054
+   },
+   {
+    "term": "performance_rating",
+    "coef": 1787.1308,
+    "p_value": 0.5327,
+    "ci_low": -3831.5869,
+    "ci_high": 7405.8485
+   },
+   {
+    "term": "training_hours",
+    "coef": 150.6785,
+    "p_value": 0.2267,
+    "ci_low": -93.7375,
+    "ci_high": 395.0944
+   },
+   {
+    "term": "age",
+    "coef": 246.0615,
+    "p_value": 0.4035,
+    "ci_low": -331.6549,
+    "ci_high": 823.7779
+   }
+  ]
+ },
+ "hire_trend": {
+  "slope_per_year": 0.5575757575757575,
+  "r": 0.12037719637009178,
+  "p": 0.7404575788937283
+ },
+ "hires_by_year": [
+  {
+   "hire_year": 2015,
+   "hires": 89,
+   "mean_salary": 803257.9,
+   "attrition_pct": 13.5
+  },
+  {
+   "hire_year": 2016,
+   "hires": 97,
+   "mean_salary": 863670.1,
+   "attrition_pct": 13.4
+  },
+  {
+   "hire_year": 2017,
+   "hires": 96,
+   "mean_salary": 897418.8,
+   "attrition_pct": 21.9
+  },
+  {
+   "hire_year": 2018,
+   "hires": 91,
+   "mean_salary": 834629.7,
+   "attrition_pct": 16.5
+  },
+  {
+   "hire_year": 2019,
+   "hires": 90,
+   "mean_salary": 790122.2,
+   "attrition_pct": 13.3
+  },
+  {
+   "hire_year": 2020,
+   "hires": 114,
+   "mean_salary": 895069.3,
+   "attrition_pct": 12.3
+  },
+  {
+   "hire_year": 2021,
+   "hires": 118,
+   "mean_salary": 874189.8,
+   "attrition_pct": 22.9
+  },
+  {
+   "hire_year": 2022,
+   "hires": 97,
+   "mean_salary": 841459.8,
+   "attrition_pct": 21.6
+  },
+  {
+   "hire_year": 2023,
+   "hires": 115,
+   "mean_salary": 830117.8,
+   "attrition_pct": 11.3
+  },
+  {
+   "hire_year": 2024,
+   "hires": 73,
+   "mean_salary": 830041.8,
+   "attrition_pct": 13.7
+  }
+ ],
+ "tenure_band": [
+  {
+   "tenure_band": "0-3",
+   "employees": 87,
+   "attrition_pct": 14.9,
+   "mean_rating": 3.06
+  },
+  {
+   "tenure_band": "3-6",
+   "employees": 333,
+   "attrition_pct": 17.7,
+   "mean_rating": 3.28
+  },
+  {
+   "tenure_band": "6-9",
+   "employees": 296,
+   "attrition_pct": 14.2,
+   "mean_rating": 3.23
+  },
+  {
+   "tenure_band": "9-12",
+   "employees": 264,
+   "attrition_pct": 16.7,
+   "mean_rating": 3.25
+  }
+ ]
+}
